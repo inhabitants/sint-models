@@ -5,7 +5,9 @@
       "name": "Krea 2 Sint Pixel",
       "title": "Krea 2 Sint Pixel · Pixel Art Game Sprites",
       "section": "Game assets",
+      "section_pt": "Assets de jogo",
       "summary": "pixel art game sprites",
+      "summary_pt": "sprites de jogo em pixel art",
       "kind": "lora",
       "triggers": [
         "sintpixel"
@@ -28,13 +30,47 @@
         "modelscope": "https://www.modelscope.ai/models/borderless/Krea-2-Sint-Pixel-Sprites-LoRA"
       },
       "license": "https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Pixel-Sprites-LoRA/blob/main/LICENSE.md",
-      "preview": "previews/Krea-2-Sint-Pixel-Sprites-LoRA.webp"
+      "preview": "previews/Krea-2-Sint-Pixel-Sprites-LoRA.webp",
+      "media": [
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Pixel-Sprites-LoRA/resolve/main/media/01.jpeg",
+          "kind": "image",
+          "prompt": "sintpixel, pixel art game sprite of a knight with a plumed helmet, sword and shield, blue team colors, standing idle, facing right, full body, flat sage green background, 16-bit retro game asset"
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Pixel-Sprites-LoRA/resolve/main/media/02.jpeg",
+          "kind": "image",
+          "prompt": "sintpixel, pixel art top-down game map of a small village, dirt paths, wooden houses with red roofs, trees and a pond, 16-bit retro RPG overworld"
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Pixel-Sprites-LoRA/resolve/main/media/03.jpeg",
+          "kind": "image",
+          "prompt": "sintpixel, pixel art game prop, a wooden treasure chest with iron bands and a gold lock, closed, three-quarter view, flat dark teal background, 16-bit retro game asset"
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Pixel-Sprites-LoRA/resolve/main/media/04.jpeg",
+          "kind": "image",
+          "prompt": "sintpixel, pixel art game sprite of a green slime monster with big eyes, bouncing, facing left, full body, flat pale cream background, 16-bit retro game asset"
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Pixel-Sprites-LoRA/resolve/main/media/05.jpeg",
+          "kind": "image",
+          "prompt": "sintpixel, pixel art game item icon, a red health potion in a round glass bottle with a cork, centered, flat slate blue background, 16-bit retro game asset"
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Pixel-Sprites-LoRA/resolve/main/media/06.jpeg",
+          "kind": "image",
+          "prompt": "sintpixel, pixel art game sprite of a knight with a plumed helmet, sword and shield, blue team colors, standing idle, facing right, full body, flat sage green background, 16-bit retro game asset"
+        }
+      ]
     },
     {
       "name": "Krea 2 Sint Isometric",
       "title": "Krea 2 Sint Isometric · 2:1 Isometric Game Assets",
       "section": "Game assets",
+      "section_pt": "Assets de jogo",
       "summary": "2:1 isometric game assets",
+      "summary_pt": "assets de jogo isométricos, em 2:1",
       "kind": "lora",
       "triggers": [
         "sintiso"
@@ -57,13 +93,47 @@
         "modelscope": "https://www.modelscope.ai/models/borderless/Krea-2-Sint-Isometric-LoRA"
       },
       "license": "https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Isometric-LoRA/blob/main/LICENSE.md",
-      "preview": "previews/Krea-2-Sint-Isometric-LoRA.webp"
+      "preview": "previews/Krea-2-Sint-Isometric-LoRA.webp",
+      "media": [
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Isometric-LoRA/resolve/main/media/01.jpeg",
+          "kind": "image",
+          "prompt": "sintiso, isometric 2:1 game asset of a tiny floating island tile with a lighthouse and two pine trees, facing bottom-right, toon shading with a dark outline, plain gray background."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Isometric-LoRA/resolve/main/media/02.jpeg",
+          "kind": "image",
+          "prompt": "sintiso, isometric 2:1 game asset of a market stall with a striped canopy and crates of fruit, facing bottom-left, toon shading with a dark outline, plain gray background."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Isometric-LoRA/resolve/main/media/03.jpeg",
+          "kind": "image",
+          "prompt": "sintiso, isometric 2:1 game asset of a red fire truck with a folded ladder on top, facing bottom-left, toon shading with a dark outline, plain gray background."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Isometric-LoRA/resolve/main/media/04.jpeg",
+          "kind": "image",
+          "prompt": "sintiso, isometric 2:1 game asset of a tall wizard tower with a blue conical roof and glowing runes, facing bottom-left, toon shading with a dark outline, plain gray background."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Isometric-LoRA/resolve/main/media/05.jpeg",
+          "kind": "image",
+          "prompt": "sintiso, isometric 2:1 game asset of a knight in silver armor holding a sword and a round shield, facing bottom-right, toon shading with a dark outline, plain gray background."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Isometric-LoRA/resolve/main/media/06.jpeg",
+          "kind": "image",
+          "prompt": "sintiso, isometric 2:1 game asset of a small orange sci-fi shuttle with landing legs, facing bottom-right, toon shading with a dark outline, plain gray background."
+        }
+      ]
     },
     {
       "name": "Krea 2 Sint Albedo",
       "title": "Krea 2 Sint Albedo · Tileable Game Textures (also MOSS Image and Z-Image Turbo)",
       "section": "Game assets",
+      "section_pt": "Assets de jogo",
       "summary": "tileable game textures",
+      "summary_pt": "texturas de jogo que repetem sem emenda",
       "kind": "lora",
       "triggers": [
         "sintalbedo"
@@ -109,13 +179,47 @@
         "modelscope": "https://www.modelscope.ai/models/borderless/Krea-2-Sint-Albedo-Tileable-Textures"
       },
       "license": "https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Albedo-Tileable-Textures/blob/main/LICENSE.md",
-      "preview": "previews/Krea-2-Sint-Albedo-Tileable-Textures.webp"
+      "preview": "previews/Krea-2-Sint-Albedo-Tileable-Textures.webp",
+      "media": [
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Albedo-Tileable-Textures/resolve/main/media/01.jpeg",
+          "kind": "image",
+          "prompt": "sintalbedo, cooled lava rock, black porous basalt with glowing orange cracks"
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Albedo-Tileable-Textures/resolve/main/media/02.jpeg",
+          "kind": "image",
+          "prompt": "sintalbedo, cooled lava rock, black porous basalt with glowing orange cracks"
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Albedo-Tileable-Textures/resolve/main/media/03.jpeg",
+          "kind": "image",
+          "prompt": "sintalbedo, mossy cobblestone path, dark grey rounded stones with bright green moss growing in the gaps"
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Albedo-Tileable-Textures/resolve/main/media/04.jpeg",
+          "kind": "image",
+          "prompt": "sintalbedo, cooled lava rock, black porous basalt with glowing orange cracks"
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Albedo-Tileable-Textures/resolve/main/media/05.jpeg",
+          "kind": "image",
+          "prompt": "sintalbedo, mossy cobblestone path, dark grey rounded stones with bright green moss growing in the gaps"
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Albedo-Tileable-Textures/resolve/main/media/06.jpeg",
+          "kind": "image",
+          "prompt": "sintalbedo, alien crystal floor, purple hexagonal plates separated by thin cyan veins"
+        }
+      ]
     },
     {
       "name": "Krea 2 Sint Poses",
       "title": "Krea 2 Sint Poses · Hard Pose Collection, One Trigger Each",
       "section": "Game assets",
+      "section_pt": "Assets de jogo",
       "summary": "hard poses, one trigger each",
+      "summary_pt": "poses difíceis, um gatilho pra cada",
       "kind": "lora",
       "triggers": [
         "sintpose_alongamento",
@@ -154,13 +258,47 @@
         "modelscope": null
       },
       "license": "https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Poses-LoRA/blob/main/LICENSE.md",
-      "preview": "previews/Krea-2-Sint-Poses-LoRA.webp"
+      "preview": "previews/Krea-2-Sint-Poses-LoRA.webp",
+      "media": [
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Poses-LoRA/resolve/main/media/01.jpeg",
+          "kind": "image",
+          "prompt": "sintpose_alongamento, an anime woman with twin black hair buns in a red mandarin jacket and loose trousers, on a temple courtyard, anime illustration"
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Poses-LoRA/resolve/main/media/02.jpeg",
+          "kind": "image",
+          "prompt": "sintpose_pouso, a muscular orc warrior with green skin and tusks, in leather straps and fur, on a dusty battlefield at sunset, fantasy illustration"
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Poses-LoRA/resolve/main/media/03.jpeg",
+          "kind": "image",
+          "prompt": "sintpose_debrucos, a cyberpunk woman with neon pink braids and a reflective silver jacket, on a wet neon-lit street at night, cinematic still"
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Poses-LoRA/resolve/main/media/04.jpeg",
+          "kind": "image",
+          "prompt": "sintpose_alongamento, a male dancer in a black t-shirt and grey sweatpants, on a sunlit dance studio floor with mirrors, photograph"
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Poses-LoRA/resolve/main/media/05.jpeg",
+          "kind": "image",
+          "prompt": "sintpose_pouso, a firefighter man in full turnout gear and helmet, on a smoky street with embers in the air, dramatic photograph"
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Poses-LoRA/resolve/main/media/06.jpeg",
+          "kind": "image",
+          "prompt": "sintpose_debrucos, an elf woman with long platinum hair and pointed ears, in a green leather ranger outfit, on a mossy forest floor with ferns, fantasy illustration"
+        }
+      ]
     },
     {
       "name": "Krea 2 Big Cities",
       "title": "Krea 2 Big Cities · Colossal Cityscapes (also Z-Image Turbo)",
       "section": "Places",
+      "section_pt": "Lugares",
       "summary": "architecture the size of mountains",
+      "summary_pt": "arquitetura do tamanho de montanha",
       "kind": "lora",
       "triggers": [
         "bgctysint"
@@ -191,13 +329,47 @@
         "modelscope": "https://www.modelscope.ai/models/borderless/Krea-2-Big-Cities-LoRA"
       },
       "license": "https://huggingface.co/Sapiensinteticos/Krea-2-Big-Cities-LoRA/blob/main/LICENSE.md",
-      "preview": "previews/Krea-2-Big-Cities-LoRA.webp"
+      "preview": "previews/Krea-2-Big-Cities-LoRA.webp",
+      "media": [
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Big-Cities-LoRA/resolve/main/media/01.jpeg",
+          "kind": "image",
+          "prompt": "bgctysint, a city of domed mosques and slender minarets on both shores of a strait, ferries and cargo ships on the water, a suspension bridge with traffic, seagulls, dusk sky with orange clouds, aerial view. Colossal scale: the architecture towers into the clouds and the people below are tiny."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Big-Cities-LoRA/resolve/main/media/02.jpeg",
+          "kind": "image",
+          "prompt": "bgctysint, a riverside city of sandstone temples, obelisks and seated pharaoh statues along the banks of a wide river, glass office towers among them, a tram line on a bridge and sailboats with white sails on the water, morning light, wide view from a high terrace. Colossal scale: the architecture towers into the clouds and the people below are tiny."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Big-Cities-LoRA/resolve/main/media/03.jpeg",
+          "kind": "image",
+          "prompt": "bgctysint, a lagoon city of gothic palaces with pointed arches and marble domes, canals with water buses and gondolas, a glass tower among the bell towers, misty morning, view from the water. Colossal scale: the architecture towers into the clouds and the people below are tiny."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Big-Cities-LoRA/resolve/main/media/04.jpeg",
+          "kind": "image",
+          "prompt": "bgctysint, a city of rose sandstone facades with columns and pediments carved into the walls of a desert canyon, a monorail crossing the gorge on a slender bridge, a camel caravan on the sand below, morning light, view from the canyon floor. Colossal scale: the architecture towers into the clouds and the people below are tiny."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Big-Cities-LoRA/resolve/main/media/05.jpeg",
+          "kind": "image",
+          "prompt": "bgctysint, a city of stone temple towers carved with faces in a jungle, a floating market with long boats on a brown river, a highway bridge on concrete pillars, humid haze, golden evening light, high angle view. Colossal scale: the architecture towers into the clouds and the people below are tiny."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Big-Cities-LoRA/resolve/main/media/06.jpeg",
+          "kind": "image",
+          "prompt": "bgctysint, a coastal city of white towers and arched bridges stacked up a sea cliff, a lighthouse at the top, sailing ships and a modern ferry in the harbor below, clear midday sky, view from the water looking up. Colossal scale: the architecture towers into the clouds and the people below are tiny."
+        }
+      ]
     },
     {
       "name": "Smart Glasses POV",
       "title": "Smart Glasses POV · MiniMax H3 LoRA",
       "section": "Video on MiniMax H3",
+      "section_pt": "Vídeo no MiniMax H3",
       "summary": "first person through smart glasses",
+      "summary_pt": "primeira pessoa pelos óculos inteligentes",
       "kind": "lora",
       "triggers": [
         "povsint"
@@ -220,13 +392,22 @@
         "modelscope": "https://www.modelscope.ai/models/borderless/Smart-Glasses-POV-H3-LoRA"
       },
       "license": "https://huggingface.co/Sapiensinteticos/Smart-Glasses-POV-H3-LoRA/blob/main/LICENSE",
-      "preview": "previews/Smart-Glasses-POV-H3-LoRA.webp"
+      "preview": "previews/Smart-Glasses-POV-H3-LoRA.webp",
+      "media": [
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Smart-Glasses-POV-H3-LoRA/resolve/main/media/01.mp4",
+          "kind": "video",
+          "prompt": "integrated_multimodal_description: [Shot 1] Live-action in the povsint style, an eye-level shot in a cozy living room at night, a wooden record player on a low cabinet in front of the view, shelves of records behind it lit by a warm lamp. Two hands enter from the bottom edge of the frame: medium olive skin, short clean nails, a chunky silver ring on the right thumb, no tattoos, the sleeves of a burgundy knit sweater. They slide a black vinyl record out of a faded orange sleeve, hold it by the edges, place it on the turntable, and the right hand lifts the tonearm and lowers the needle gently onto the spinning record. The view leans in close to watch the needle drop. One continuous shot, no cuts. overall_soundscape: The soft slide of vinyl leaving the paper sleeve, the click of the turntable starting, the crackle of the needle landing, and a warm old soul song beginning to play. non_diegetic_music: N/A"
+        }
+      ]
     },
     {
       "name": "Friend's POV",
       "title": "Friend's POV · MiniMax H3 LoRA",
       "section": "Video on MiniMax H3",
+      "section_pt": "Vídeo no MiniMax H3",
       "summary": "the video your friend shot on their phone",
+      "summary_pt": "o vídeo que o seu amigo filmou no celular",
       "kind": "lora",
       "triggers": [
         "celsint"
@@ -249,13 +430,27 @@
         "modelscope": "https://www.modelscope.ai/models/borderless/Friends-POV-H3-LoRA"
       },
       "license": "https://huggingface.co/Sapiensinteticos/Friends-POV-H3-LoRA/blob/main/LICENSE",
-      "preview": "previews/Friends-POV-H3-LoRA.webp"
+      "preview": "previews/Friends-POV-H3-LoRA.webp",
+      "media": [
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Friends-POV-H3-LoRA/resolve/main/media/01.mp4",
+          "kind": "video",
+          "prompt": "integrated_multimodal_description: [Shot 1] Live-action in the celsint style, a medium shot moving fast down a brightly lit supermarket aisle at night, filmed by a friend running right behind. A tall man with a shaved head, a thick black beard and a mustard corduroy jacket rides on the back of a shopping cart like a scooter in the right third of the frame, his elbow cut by the frame edge, one fist in the air. The friend filming has to run to keep up and the view bounces hard with every step. The cart clips a tower of toilet paper packs at the end of the aisle, the packs tumble down around him, one bounces off the friend filming and the frame jolts sideways. He jumps off the cart, bent over laughing. One continuous shot, no cuts. overall_soundscape: Cart wheels rattling on the tiles, sneakers squeaking, tinny store music from the ceiling, the soft thuds of the packs falling, his laugh, and a friend wheezing with laughter close behind the camera. non_diegetic_music: N/A"
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Friends-POV-H3-LoRA/resolve/main/media/02.mp4",
+          "kind": "video",
+          "prompt": "integrated_multimodal_description: [Shot 1] Live-action in the celsint style, a medium shot in a small crowded living room at a house party at night, warm lamps and a string of coloured lights. A woman with a grey-streaked afro, big red glasses and a green velvet blazer dances in the left third of the frame, her shoulder cut by the frame edge, pulling the friend who is filming toward her by the wrist, so the view lurches forward and sways with the beat. She spins, her elbow knocks a bowl of popcorn off a shelf and popcorn rains over a man on the sofa. A dancing guest bumps the friend filming from behind, the frame jolts sideways, then finds her again, hands over her mouth, doubled over laughing. One continuous shot, no cuts. overall_soundscape: A loud disco track from a small speaker, people singing along off key, the bowl clattering on the floor, a burst of laughter, and a friend laughing and saying sorry close behind the camera. non_diegetic_music: N/A"
+        }
+      ]
     },
     {
       "name": "INBT",
       "title": "INBT · 2D Anime Cel Style for MiniMax H3",
       "section": "Video on MiniMax H3",
+      "section_pt": "Vídeo no MiniMax H3",
       "summary": "2D anime cel style, bold lineart and flat color",
+      "summary_pt": "anime 2D em cel, traço forte e cor chapada",
       "kind": "lora",
       "triggers": [
         "inbtsint"
@@ -278,13 +473,47 @@
         "modelscope": "https://www.modelscope.ai/models/borderless/INBT-Anime-Cel-Style-H3-LoRA"
       },
       "license": "https://huggingface.co/Sapiensinteticos/INBT-Anime-Cel-Style-H3-LoRA/blob/main/LICENSE",
-      "preview": "previews/INBT-Anime-Cel-Style-H3-LoRA.webp"
+      "preview": "previews/INBT-Anime-Cel-Style-H3-LoRA.webp",
+      "media": [
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/INBT-Anime-Cel-Style-H3-LoRA/resolve/main/media/01.mp4",
+          "kind": "video",
+          "prompt": "integrated_multimodal_description: [Shot 1] 2D-animated in the inbtsint style, a full shot from a low angle, a fast tracking shot rolling backward in front of her. A woman skateboards down a steep hillside street at golden hour, knees bent, arms loose for balance, her board carving in long S-turns. She has long silver-white hair in two thick braids flying behind her, sharp grey eyes, deep brown skin, a gold septum ring and a scatter of small gold studs along both ears. She wears an oversized mustard windbreaker unzipped over a white tank top, wide black trousers rolled at the ankle and beat-up white high-top sneakers. Low warm sun flares between the houses behind her, long shadows stretch across the asphalt, power lines and a distant blue sea sit at the bottom of the hill. She whoops, throws one arm up into the light, crouches low into the last turn and grins at the camera as the wind whips her braids across her face. overall_soundscape: The rolling roar of skateboard wheels on rough asphalt, the clack of the board over a seam, wind rushing past, and a short joyful whoop. non_diegetic_music: N/A"
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/INBT-Anime-Cel-Style-H3-LoRA/resolve/main/media/02.mp4",
+          "kind": "video",
+          "prompt": "integrated_multimodal_description: [Shot 1] 2D-animated in the inbtsint style, a wide shot at eye level, a slow push in at slow speed. An empty street corner at night in heavy rain, with no people in the frame. A small ramen stall with a red cloth curtain glows warm orange on the left, steam rolling out of its pot and curling under a dripping awning. Stacked apartment balconies climb the right side of the frame, hung with laundry, potted plants and humming air-conditioning units, and a tangle of power cables crosses the purple-blue sky. Pink and teal neon reflects in long streaks across the wet asphalt, and puddles ripple with every drop. A black cat with a white chest walks along the top of a low concrete wall, stops under the awning, shakes the rain from one paw and sits down facing the steam. A traffic light at the far corner changes from green to red and paints the puddles red. overall_soundscape: Steady heavy rain on asphalt and awnings, water dripping from cables, a soft bubbling pot and the low hum of air-conditioning units. non_diegetic_music: N/A"
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/INBT-Anime-Cel-Style-H3-LoRA/resolve/main/media/03.mp4",
+          "kind": "video",
+          "prompt": "integrated_multimodal_description: [Shot 1] 2D-animated in the inbtsint style, a medium shot at eye level, a static shot. A woman stands in a cluttered late-night atelier beside a dressmaker's mannequin draped in a half-pinned deep green dress, a desk lamp throwing warm orange light from the left and a blue city window glowing behind her. She has long layered hair in a vertical gradient from deep crimson at the roots through raspberry to hot pink at the tips, side-parted with loose face-framing strands, amber-gold eyes with defined upper lashes, freckles across her nose and cheeks, warm tan skin, several small piercings on both ears, a black leather ring choker, and a thin silver chain carrying a scissors charm and a comb charm at her collarbone. Full floral-and-skull tattoo sleeves cover both forearms, with ornamental mehndi linework on the backs of both hands and stacked bracelets on both wrists. She wears an oversized grey band t-shirt with a skull print slipping off one shoulder, black bike shorts and a black thigh garter, and she is barefoot on the wooden floor. She pulls a pin from between her lips, pushes it into the fabric at the mannequin's waist, steps back and tilts her head, then turns toward the camera with a slow sideways smirk, and the woman with a low, dry voice (S1) says: <d>[English] It's you.</d> She raises one eyebrow and holds the look. overall_soundscape: Quiet room tone of a small studio at night, the soft rustle of fabric, a pin sliding into cloth, and distant city traffic through the window. non_diegetic_music: N/A"
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/INBT-Anime-Cel-Style-H3-LoRA/resolve/main/media/04.mp4",
+          "kind": "video",
+          "prompt": "integrated_multimodal_description: [Shot 1] 2D-animated in the inbtsint style, a medium shot at eye level, a slow tracking shot moving left with him. A man rides a scuffed black fixed-gear bike into a narrow neon alley at night and skids to a stop in a puddle, one foot planted. He has short black hair shaved at the sides with a messy top, dark brown eyes, warm brown skin, a thin scar through his left eyebrow and a small silver hoop in his right ear. He wears a faded orange courier jacket with reflective stripes over a black hoodie, fingerless gloves, a messenger bag strapped across his chest and a black cloth mask pulled up over his nose. Pink and teal shop signs glow on the wet walls, a vending machine hums behind him and steam drifts from a grate. He pulls the mask down to his chin, wipes rain off his forehead with the back of his glove, and flashes a tired, crooked grin straight at the camera as the man with a low, easy voice (S1) says: <d>[English] Last one tonight.</d> He taps the bag twice. overall_soundscape: Rain pattering on metal awnings, the hiss of a bike tire skidding through a puddle, the hum of a vending machine, and a distant car horn. non_diegetic_music: N/A"
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/INBT-Anime-Cel-Style-H3-LoRA/resolve/main/media/05.mp4",
+          "kind": "video",
+          "prompt": "integrated_multimodal_description: [Shot 1] 2D-animated in the inbtsint style, a medium two-shot at eye level, a static shot. Two women in a small self-service laundromat at three in the morning under flickering fluorescent tubes, a row of front-loading machines spinning behind them. On the left, the first woman (S1) sits on top of a washing machine swinging her bare feet; she has long layered hair in a vertical gradient from deep crimson at the roots to hot pink at the tips, amber-gold eyes, freckles, warm tan skin, a black leather ring choker, floral-and-skull tattoo sleeves on both forearms, and she wears an oversized grey skull t-shirt and black bike shorts. On the right, the second woman (S2) stands holding an empty laundry basket; she has a chin-length straight bob in a vertical gradient from lavender-blue to soft pink at the tips, teal-cyan almond-shaped eyes, fair skin, a thin silver ring pendant necklace, and she wears an oversized cream cable-knit sweater and black leggings. The first woman pulls a folded black hoodie out of the dryer and tosses it; the second catches it against her chest, laughs, and the woman with a low, dry voice (S1) says: <d>[English] That one's mine now.</d> The second woman rolls her eyes and hugs the hoodie tighter. overall_soundscape: The rumble and click of spinning washing machines, a buzzing fluorescent tube, soft fabric thumps and a short laugh. non_diegetic_music: N/A"
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/INBT-Anime-Cel-Style-H3-LoRA/resolve/main/media/06.mp4",
+          "kind": "video",
+          "prompt": "integrated_multimodal_description: [Shot 1] 2D-animated in the inbtsint style, a medium close-up at eye level, a static shot with a slow push in at slow speed. A woman sits by the window of a moving night tram, a spiral notebook open on her knee and a pencil in her right hand. She has a chin-length straight bob haircut in a vertical gradient from lavender-blue at the crown through lilac to soft pink at the tips, side-swept bangs over part of her forehead and loose strands framing her cheeks, teal-cyan almond-shaped eyes with a long defined upper lash line, thin eyebrows the color of her hair, fair matte skin, and a thin silver chain necklace with a small silver ring pendant at her collarbone. She wears an oversized cream cable-knit sweater with the sleeves pushed up to the elbow and black over-ear headphones resting around her neck. Pink and cyan neon signs slide past the rain-streaked window behind her and throw moving color across her face and the notebook page. She frowns at the page and taps the pencil twice against her lower lip, then her eyes widen; she scribbles a line fast, looks up toward the window with a crooked closed-mouth smile, and the woman with a low, playful voice (S1) says: <d>[Portuguese] Achei o refrão.</d> She lets out a short breath of a laugh and bends back over the notebook, writing. overall_soundscape: The steady rumble of tram wheels on the rails, rain tapping on the window glass, the scratch of the pencil on paper, and a soft exhale of laughter. non_diegetic_music: N/A"
+        }
+      ]
     },
     {
       "name": "Krea 2 Ad Infinitum",
       "title": "Krea 2 Ad Infinitum · Vintage Ad Illustration LoRA (also MOSS Image)",
       "section": "Illustration and painting",
+      "section_pt": "Ilustração e pintura",
       "summary": "vintage ad illustration, 1885 to 1948",
+      "summary_pt": "ilustração de anúncio antigo, de 1885 a 1948",
       "kind": "lora",
       "triggers": [
         "adincsint",
@@ -330,7 +559,39 @@
         "modelscope": "https://www.modelscope.ai/models/borderless/Krea-2-Ad-Infinitum-LoRA"
       },
       "license": "https://huggingface.co/Sapiensinteticos/Krea-2-Ad-Infinitum-LoRA/blob/main/LICENSE.md",
-      "preview": "previews/Krea-2-Ad-Infinitum-LoRA.webp"
+      "preview": "previews/Krea-2-Ad-Infinitum-LoRA.webp",
+      "media": [
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Ad-Infinitum-LoRA/resolve/main/media/01.jpeg",
+          "kind": "image",
+          "prompt": "adincsint, in an eye-level medium shot, a smiling woman in a yellow dress holds up a large white smart speaker with a glowing ring on top. The smart speaker wears the small adin.fyi badge, a cream oval lozenge with a thin red border and a tiny four-point star at each end, with a red script wordmark reading adin.fyi, on the front of its case. The only words on the page are the headline \"IT HEARS EVERYTHING\" at the top, in bold black period display capitals, the line \"Even What You Didn't Say\" in red lettering at the bottom, and \"CIRCA 2049\" on a small round red rubber stamp in the bottom right corner"
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Ad-Infinitum-LoRA/resolve/main/media/02.jpeg",
+          "kind": "image",
+          "prompt": "adnclsk, a pale woman in a high-collared lavender dress holds a small tin of wafers against her cheek, half figure, eye level. The only words on the page are the headline \"ARSENIC COMPLEXION WAFERS\" at the top, in bold purple period display capitals, and the line \"For a Lovely Pale Glow\" in black lettering on a cream panel at the bottom"
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Ad-Infinitum-LoRA/resolve/main/media/03.jpeg",
+          "kind": "image",
+          "prompt": "adincsint, in an eye-level medium shot, a smiling woman in a yellow dress holds up a large white smart speaker with a glowing ring on top. The smart speaker wears the small adin.fyi badge, a cream oval lozenge with a thin red border and a tiny four-point star at each end, with a red script wordmark reading adin.fyi, on the front of its case. The only words on the page are the headline \"IT HEARS EVERYTHING\" at the top, in bold black period display capitals, the line \"Even What You Didn't Say\" in red lettering at the bottom, and \"CIRCA 2049\" on a small round red rubber stamp in the bottom right corner"
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Ad-Infinitum-LoRA/resolve/main/media/04.jpeg",
+          "kind": "image",
+          "prompt": "adnclsk, a pale woman in a high-collared lavender dress holds a small tin of wafers against her cheek, half figure, eye level. The only words on the page are the headline \"ARSENIC COMPLEXION WAFERS\" at the top, in bold purple period display capitals, and the line \"For a Lovely Pale Glow\" in black lettering on a cream panel at the bottom"
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Ad-Infinitum-LoRA/resolve/main/media/05.jpeg",
+          "kind": "image",
+          "prompt": "adincsint, in an eye-level full-figure shot inside a sunny living room, a smiling woman in a polka-dot dress and pearls reclines on a sofa reading a magazine while a round robot vacuum cleaner with a glowing blue ring glides across the patterned rug, a small white terrier crouches and barks at it. The only words on the page are the headline \"SHE NEVER SWEEPS AGAIN\" at the top, in bold dark red period display capitals, the word \"LEISURE\" on the magazine cover, and the line \"It Maps Every Room. It Remembers Every Crumb\" on a pale panel at the bottom"
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Ad-Infinitum-LoRA/resolve/main/media/06.jpeg",
+          "kind": "image",
+          "prompt": "adnclsk, a woman in a long red coat and a feathered hat lifts a steaming cup with both hands while a black cat rubs against her skirt, half figure, eye level. The only words on the page are the headline \"MIDNIGHT COCOA\" at the top, in bold black period display capitals, and the line \"Warms the Whole House\" in red lettering on a cream panel at the bottom"
+        }
+      ]
     }
   ]
 }
