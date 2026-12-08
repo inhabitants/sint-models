@@ -1,0 +1,307 @@
+{
+  "_about": "Open models from Sint.fyi (Sapiens Sintéticos). Files live on Hugging Face, Civitai and ModelScope; this list points to them. Each model follows the license linked in its entry.",
+  "models": [
+    {
+      "name": "Krea 2 Sint Pixel",
+      "title": "Krea 2 Sint Pixel · Pixel Art Game Sprites",
+      "section": "Game assets",
+      "summary": "pixel art game sprites",
+      "kind": "lora",
+      "triggers": [
+        "sintpixel"
+      ],
+      "runs_on": [
+        "Krea 2"
+      ],
+      "files": [
+        {
+          "file": "krea-2-sint-pixel-sprites_krea-1-0.safetensors",
+          "runs_on": "Krea 2",
+          "version": "Krea 1.0",
+          "mb": 218,
+          "sha256": "18934da496bdf32232274d62b5cbd497b1bfacf735fc324e9f1be8bbf48302f4"
+        }
+      ],
+      "links": {
+        "huggingface": "https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Pixel-Sprites-LoRA",
+        "civitai": "https://civitai.com/models/3050706",
+        "modelscope": "https://www.modelscope.ai/models/borderless/Krea-2-Sint-Pixel-Sprites-LoRA"
+      },
+      "license": "https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Pixel-Sprites-LoRA/blob/main/LICENSE.md",
+      "preview": "previews/Krea-2-Sint-Pixel-Sprites-LoRA.webp"
+    },
+    {
+      "name": "Krea 2 Sint Isometric",
+      "title": "Krea 2 Sint Isometric · 2:1 Isometric Game Assets",
+      "section": "Game assets",
+      "summary": "2:1 isometric game assets",
+      "kind": "lora",
+      "triggers": [
+        "sintiso"
+      ],
+      "runs_on": [
+        "Krea 2"
+      ],
+      "files": [
+        {
+          "file": "krea-2-sint-isometric_krea-1-0.safetensors",
+          "runs_on": "Krea 2",
+          "version": "Krea 1.0",
+          "mb": 218,
+          "sha256": "fbca734d895ff98e72f66bb9a4cd07fcd90a5ad5d35c05a75f9b2104d64d5b76"
+        }
+      ],
+      "links": {
+        "huggingface": "https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Isometric-LoRA",
+        "civitai": "https://civitai.com/models/3054567",
+        "modelscope": "https://www.modelscope.ai/models/borderless/Krea-2-Sint-Isometric-LoRA"
+      },
+      "license": "https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Isometric-LoRA/blob/main/LICENSE.md",
+      "preview": "previews/Krea-2-Sint-Isometric-LoRA.webp"
+    },
+    {
+      "name": "Krea 2 Sint Albedo",
+      "title": "Krea 2 Sint Albedo · Tileable Game Textures (also MOSS Image and Z-Image Turbo)",
+      "section": "Game assets",
+      "summary": "tileable game textures",
+      "kind": "lora",
+      "triggers": [
+        "sintalbedo"
+      ],
+      "runs_on": [
+        "Krea 2",
+        "Z-Image Turbo",
+        "MOSS Image"
+      ],
+      "files": [
+        {
+          "file": "krea-2-sint-albedo-tileable-textures_zit-1-0.safetensors",
+          "runs_on": "Z-Image Turbo",
+          "version": "ZIT 1.0",
+          "mb": 162,
+          "sha256": "060a007e982e4bacf9164272c597ed6407be1a855deb46edf9b6ef7462f08c74"
+        },
+        {
+          "file": "krea-2-sint-albedo-tileable-textures_moss-1-1.safetensors",
+          "runs_on": "MOSS Image",
+          "version": "MOSS 1.1",
+          "mb": 138,
+          "sha256": "8077758ca15604ef4c1dc152494fc1cbd11e14179f6673d8bd62c1797813e1ce"
+        },
+        {
+          "file": "krea-2-sint-albedo-tileable-textures_moss-1-0.safetensors",
+          "runs_on": "MOSS Image",
+          "version": "MOSS 1.0",
+          "mb": 138,
+          "sha256": "37edc63030caf865b777538b40b2c424a283318bda735951f35adc49fdf469ce"
+        },
+        {
+          "file": "krea-2-sint-albedo-tileable-textures_krea-1-0.safetensors",
+          "runs_on": "Krea 2",
+          "version": "Krea 1.0",
+          "mb": 218,
+          "sha256": "a0499115d6d5acad91a60887b99121b87e793752d33e1cd080fcbd6c868f7595"
+        }
+      ],
+      "links": {
+        "huggingface": "https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Albedo-Tileable-Textures",
+        "civitai": "https://civitai.com/models/3049124",
+        "modelscope": "https://www.modelscope.ai/models/borderless/Krea-2-Sint-Albedo-Tileable-Textures"
+      },
+      "license": "https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Albedo-Tileable-Textures/blob/main/LICENSE.md",
+      "preview": "previews/Krea-2-Sint-Albedo-Tileable-Textures.webp"
+    },
+    {
+      "name": "Krea 2 Sint Poses",
+      "title": "Krea 2 Sint Poses · Hard Pose Collection, One Trigger Each",
+      "section": "Game assets",
+      "summary": "hard poses, one trigger each",
+      "kind": "lora",
+      "triggers": [
+        "sintpose_alongamento",
+        "sintpose_pouso",
+        "sintpose_debrucos"
+      ],
+      "runs_on": [
+        "Krea 2"
+      ],
+      "files": [
+        {
+          "file": "krea-2-sint-poses_straddle-stretch-krea-2.safetensors",
+          "runs_on": "Krea 2",
+          "version": "Straddle Stretch · Krea 2",
+          "mb": 218,
+          "sha256": "5552efc2a6d60c0427f0799a48086df0a2826ccb61930f3b99601e5f89c16e6a"
+        },
+        {
+          "file": "krea-2-sint-poses_hero-landing-krea-2.safetensors",
+          "runs_on": "Krea 2",
+          "version": "Hero Landing · Krea 2",
+          "mb": 218,
+          "sha256": "ed763ea6044a25e6e3088893bb051ed1ba95cc7ee23f793378be5df3a29550ca"
+        },
+        {
+          "file": "krea-2-sint-poses_prone-chin-rest-krea-2.safetensors",
+          "runs_on": "Krea 2",
+          "version": "Prone Chin Rest · Krea 2",
+          "mb": 218,
+          "sha256": "889f44175af12b6c714a814b19fc0fd8da7c78bc3a518dc1ac77eec1df2303c4"
+        }
+      ],
+      "links": {
+        "huggingface": "https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Poses-LoRA",
+        "civitai": "https://civitai.com/models/3069226",
+        "modelscope": null
+      },
+      "license": "https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Poses-LoRA/blob/main/LICENSE.md",
+      "preview": "previews/Krea-2-Sint-Poses-LoRA.webp"
+    },
+    {
+      "name": "Krea 2 Big Cities",
+      "title": "Krea 2 Big Cities · Colossal Cityscapes (also Z-Image Turbo)",
+      "section": "Places",
+      "summary": "architecture the size of mountains",
+      "kind": "lora",
+      "triggers": [
+        "bgctysint"
+      ],
+      "runs_on": [
+        "Krea 2",
+        "Z-Image Turbo"
+      ],
+      "files": [
+        {
+          "file": "krea-2-big-cities_zit-1-0.safetensors",
+          "runs_on": "Z-Image Turbo",
+          "version": "ZIT 1.0",
+          "mb": 162,
+          "sha256": "179c5980fd5ec964641f87ae45a7dd1f98b8fd6817a95fa8eae72bc5a1415092"
+        },
+        {
+          "file": "krea-2-big-cities_krea-1-0.safetensors",
+          "runs_on": "Krea 2",
+          "version": "Krea 1.0",
+          "mb": 218,
+          "sha256": "be6cbe1597607dd9df95e6e1d46b6242e4d5ed327cbf546b2b5e146baf47ba77"
+        }
+      ],
+      "links": {
+        "huggingface": "https://huggingface.co/Sapiensinteticos/Krea-2-Big-Cities-LoRA",
+        "civitai": "https://civitai.com/models/3053843",
+        "modelscope": "https://www.modelscope.ai/models/borderless/Krea-2-Big-Cities-LoRA"
+      },
+      "license": "https://huggingface.co/Sapiensinteticos/Krea-2-Big-Cities-LoRA/blob/main/LICENSE.md",
+      "preview": "previews/Krea-2-Big-Cities-LoRA.webp"
+    },
+    {
+      "name": "Smart Glasses POV",
+      "title": "Smart Glasses POV · MiniMax H3 LoRA",
+      "section": "Video on MiniMax H3",
+      "summary": "first person through smart glasses",
+      "kind": "lora",
+      "triggers": [
+        "povsint"
+      ],
+      "runs_on": [
+        "MiniMax H3"
+      ],
+      "files": [
+        {
+          "file": "smart-glasses-pov-h3_h3-v1.safetensors",
+          "runs_on": "MiniMax H3",
+          "version": "H3 V1",
+          "mb": 591,
+          "sha256": "962f76bfbf5136b689b30811bfc2f3608300fb88522d897bf874b384863fdea6"
+        }
+      ],
+      "links": {
+        "huggingface": "https://huggingface.co/Sapiensinteticos/Smart-Glasses-POV-H3-LoRA",
+        "civitai": "https://civitai.com/models/3040975",
+        "modelscope": "https://www.modelscope.ai/models/borderless/Smart-Glasses-POV-H3-LoRA"
+      },
+      "license": "https://huggingface.co/Sapiensinteticos/Smart-Glasses-POV-H3-LoRA/blob/main/LICENSE",
+      "preview": "previews/Smart-Glasses-POV-H3-LoRA.webp"
+    },
+    {
+      "name": "Friend's POV",
+      "title": "Friend's POV · MiniMax H3 LoRA",
+      "section": "Video on MiniMax H3",
+      "summary": "the video your friend shot on their phone",
+      "kind": "lora",
+      "triggers": [
+        "celsint"
+      ],
+      "runs_on": [
+        "MiniMax H3"
+      ],
+      "files": [
+        {
+          "file": "friends-pov-h3_h3-v1.safetensors",
+          "runs_on": "MiniMax H3",
+          "version": "H3 V1",
+          "mb": 591,
+          "sha256": "6d7055b93a9879045f615c5bae34ead5d7f01982be9ad094c2b1aa059da63083"
+        }
+      ],
+      "links": {
+        "huggingface": "https://huggingface.co/Sapiensinteticos/Friends-POV-H3-LoRA",
+        "civitai": "https://civitai.com/models/3040960",
+        "modelscope": "https://www.modelscope.ai/models/borderless/Friends-POV-H3-LoRA"
+      },
+      "license": "https://huggingface.co/Sapiensinteticos/Friends-POV-H3-LoRA/blob/main/LICENSE",
+      "preview": "previews/Friends-POV-H3-LoRA.webp"
+    },
+    {
+      "name": "Krea 2 Ad Infinitum",
+      "title": "Krea 2 Ad Infinitum · Vintage Ad Illustration LoRA (also MOSS Image)",
+      "section": "Illustration and painting",
+      "summary": "vintage ad illustration, 1885 to 1948",
+      "kind": "lora",
+      "triggers": [
+        "adincsint",
+        "adnclsk"
+      ],
+      "runs_on": [
+        "Krea 2",
+        "MOSS Image"
+      ],
+      "files": [
+        {
+          "file": "krea-2-ad-infinitum_moss-1-0-future-vintage.safetensors",
+          "runs_on": "MOSS Image",
+          "version": "MOSS 1.0 Future Vintage",
+          "mb": 138,
+          "sha256": "d2a8567096e01c0e23c7a9e589e1786b54ef0509ccbf28b104f7712afb29de11"
+        },
+        {
+          "file": "krea-2-ad-infinitum_moss-1-0-classic.safetensors",
+          "runs_on": "MOSS Image",
+          "version": "MOSS 1.0 Classic",
+          "mb": 138,
+          "sha256": "49e31ed3b65d61a783a7c8a4655c53bbe595f363a0a0e46169ede105127ed1ab"
+        },
+        {
+          "file": "krea-2-ad-infinitum_krea-1-0-future-vintage.safetensors",
+          "runs_on": "Krea 2",
+          "version": "Krea 1.0 Future Vintage",
+          "mb": 218,
+          "sha256": "d9a0cfea683502609b3b620b32d0c0aa9f4b1c51ad84d829cdfc44108a080806"
+        },
+        {
+          "file": "krea-2-ad-infinitum_krea-1-0-classic.safetensors",
+          "runs_on": "Krea 2",
+          "version": "Krea 1.0 Classic",
+          "mb": 218,
+          "sha256": "420119ce942536e243e84bbee0a96bea6e4e58fa91b091a469a073d8d6ea0527"
+        }
+      ],
+      "links": {
+        "huggingface": "https://huggingface.co/Sapiensinteticos/Krea-2-Ad-Infinitum-LoRA",
+        "civitai": "https://civitai.com/models/3039759",
+        "modelscope": "https://www.modelscope.ai/models/borderless/Krea-2-Ad-Infinitum-LoRA"
+      },
+      "license": "https://huggingface.co/Sapiensinteticos/Krea-2-Ad-Infinitum-LoRA/blob/main/LICENSE.md",
+      "preview": "previews/Krea-2-Ad-Infinitum-LoRA.webp"
+    }
+  ]
+}

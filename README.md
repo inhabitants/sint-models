@@ -1,0 +1,115 @@
+<a href="https://www.sapiensinteticos.com/"><img src="assets/banner.png" alt="Sint.fyi: open models for Krea 2, MiniMax H3, Z-Image Turbo and MOSS Image by Sapiens Sintéticos" width="100%"></a>
+
+# Sint.fyi models
+
+Open models for Krea 2, MiniMax H3, Z-Image Turbo and MOSS Image. Each one does one job, and every sample on its page carries the prompt that made it: paste it, then change the subject.
+
+The files live on Hugging Face, Civitai and ModelScope. This repo is the map, and [`models.json`](models.json) is the same map for agents and scripts.
+
+## Game assets
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Pixel-Sprites-LoRA"><img src="previews/Krea-2-Sint-Pixel-Sprites-LoRA.webp" width="400" alt="Krea 2 Sint Pixel: pixel art game sprites"></a><br>
+<b><a href="https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Pixel-Sprites-LoRA">Krea 2 Sint Pixel</a></b><br>
+pixel art game sprites<br>
+<sub>Trigger <code>sintpixel</code> · Runs on Krea 2</sub><br>
+<sub><a href="https://civitai.com/models/3050706">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Pixel-Sprites-LoRA">Hugging Face</a> · <a href="https://www.modelscope.ai/models/borderless/Krea-2-Sint-Pixel-Sprites-LoRA">ModelScope</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Isometric-LoRA"><img src="previews/Krea-2-Sint-Isometric-LoRA.webp" width="400" alt="Krea 2 Sint Isometric: 2:1 isometric game assets"></a><br>
+<b><a href="https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Isometric-LoRA">Krea 2 Sint Isometric</a></b><br>
+2:1 isometric game assets<br>
+<sub>Trigger <code>sintiso</code> · Runs on Krea 2</sub><br>
+<sub><a href="https://civitai.com/models/3054567">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Isometric-LoRA">Hugging Face</a> · <a href="https://www.modelscope.ai/models/borderless/Krea-2-Sint-Isometric-LoRA">ModelScope</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Albedo-Tileable-Textures"><img src="previews/Krea-2-Sint-Albedo-Tileable-Textures.webp" width="400" alt="Krea 2 Sint Albedo: tileable game textures"></a><br>
+<b><a href="https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Albedo-Tileable-Textures">Krea 2 Sint Albedo</a></b><br>
+tileable game textures<br>
+<sub>Trigger <code>sintalbedo</code> · Runs on Krea 2, Z-Image Turbo and MOSS Image</sub><br>
+<sub><a href="https://civitai.com/models/3049124">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Albedo-Tileable-Textures">Hugging Face</a> · <a href="https://www.modelscope.ai/models/borderless/Krea-2-Sint-Albedo-Tileable-Textures">ModelScope</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Poses-LoRA"><img src="previews/Krea-2-Sint-Poses-LoRA.webp" width="400" alt="Krea 2 Sint Poses: hard poses, one trigger each"></a><br>
+<b><a href="https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Poses-LoRA">Krea 2 Sint Poses</a></b><br>
+hard poses, one trigger each<br>
+<sub>Triggers <code>sintpose_alongamento</code> <code>sintpose_pouso</code> <code>sintpose_debrucos</code> · Runs on Krea 2</sub><br>
+<sub><a href="https://civitai.com/models/3069226">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Poses-LoRA">Hugging Face</a></sub>
+</td>
+</tr>
+</table>
+
+## Places
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://huggingface.co/Sapiensinteticos/Krea-2-Big-Cities-LoRA"><img src="previews/Krea-2-Big-Cities-LoRA.webp" width="400" alt="Krea 2 Big Cities: architecture the size of mountains"></a><br>
+<b><a href="https://huggingface.co/Sapiensinteticos/Krea-2-Big-Cities-LoRA">Krea 2 Big Cities</a></b><br>
+architecture the size of mountains<br>
+<sub>Trigger <code>bgctysint</code> · Runs on Krea 2 and Z-Image Turbo</sub><br>
+<sub><a href="https://civitai.com/models/3053843">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Krea-2-Big-Cities-LoRA">Hugging Face</a> · <a href="https://www.modelscope.ai/models/borderless/Krea-2-Big-Cities-LoRA">ModelScope</a></sub>
+</td>
+<td width="50%"></td>
+</tr>
+</table>
+
+## Video on MiniMax H3
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://huggingface.co/Sapiensinteticos/Smart-Glasses-POV-H3-LoRA"><img src="previews/Smart-Glasses-POV-H3-LoRA.webp" width="400" alt="Smart Glasses POV: first person through smart glasses"></a><br>
+<b><a href="https://huggingface.co/Sapiensinteticos/Smart-Glasses-POV-H3-LoRA">Smart Glasses POV</a></b><br>
+first person through smart glasses<br>
+<sub>Trigger <code>povsint</code> · Runs on MiniMax H3</sub><br>
+<sub><a href="https://civitai.com/models/3040975">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Smart-Glasses-POV-H3-LoRA">Hugging Face</a> · <a href="https://www.modelscope.ai/models/borderless/Smart-Glasses-POV-H3-LoRA">ModelScope</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://huggingface.co/Sapiensinteticos/Friends-POV-H3-LoRA"><img src="previews/Friends-POV-H3-LoRA.webp" width="400" alt="Friend's POV: the video your friend shot on their phone"></a><br>
+<b><a href="https://huggingface.co/Sapiensinteticos/Friends-POV-H3-LoRA">Friend's POV</a></b><br>
+the video your friend shot on their phone<br>
+<sub>Trigger <code>celsint</code> · Runs on MiniMax H3</sub><br>
+<sub><a href="https://civitai.com/models/3040960">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Friends-POV-H3-LoRA">Hugging Face</a> · <a href="https://www.modelscope.ai/models/borderless/Friends-POV-H3-LoRA">ModelScope</a></sub>
+</td>
+</tr>
+</table>
+
+## Illustration and painting
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://huggingface.co/Sapiensinteticos/Krea-2-Ad-Infinitum-LoRA"><img src="previews/Krea-2-Ad-Infinitum-LoRA.webp" width="400" alt="Krea 2 Ad Infinitum: vintage ad illustration, 1885 to 1948"></a><br>
+<b><a href="https://huggingface.co/Sapiensinteticos/Krea-2-Ad-Infinitum-LoRA">Krea 2 Ad Infinitum</a></b><br>
+vintage ad illustration, 1885 to 1948<br>
+<sub>Triggers <code>adincsint</code> <code>adnclsk</code> · Runs on Krea 2 and MOSS Image</sub><br>
+<sub><a href="https://civitai.com/models/3039759">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Krea-2-Ad-Infinitum-LoRA">Hugging Face</a> · <a href="https://www.modelscope.ai/models/borderless/Krea-2-Ad-Infinitum-LoRA">ModelScope</a></sub>
+</td>
+<td width="50%"></td>
+</tr>
+</table>
+
+## Run them
+
+- **ComfyUI:** each model page says where the file goes, with steps and strength.
+- **Prompts:** every sample on Hugging Face and Civitai keeps the prompt and seed that made it.
+- **New models** open one at a time on Hugging Face and land here the same day.
+
+## Where they live
+
+- [Hugging Face](https://huggingface.co/Sapiensinteticos): one repo per model, with the weights
+- [Civitai](https://civitai.com/user/AriaMaiven): the full catalog, including models not mirrored yet
+- [ModelScope](https://www.modelscope.ai/profile/borderless): the same files on ModelScope
+
+## License
+
+Each model ships under the license linked on its own page, plus its base model's license. This catalog (README, `models.json` and previews) is [CC BY 4.0](LICENSE.md). Every preview is AI-generated.
+
+Published as is, with no support promised.
+
+Made at [Sapiens Sintéticos](https://www.sapiensinteticos.com/).
