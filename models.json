@@ -252,6 +252,35 @@
       "preview": "previews/Friends-POV-H3-LoRA.webp"
     },
     {
+      "name": "INBT",
+      "title": "INBT · 2D Anime Cel Style for MiniMax H3",
+      "section": "Video on MiniMax H3",
+      "summary": "2D anime cel style, bold lineart and flat color",
+      "kind": "lora",
+      "triggers": [
+        "inbtsint"
+      ],
+      "runs_on": [
+        "MiniMax H3"
+      ],
+      "files": [
+        {
+          "file": "inbt-anime-cel-style-h3_h3-v1.safetensors",
+          "runs_on": "MiniMax H3",
+          "version": "H3 V1",
+          "mb": 591,
+          "sha256": "d7321903ce3e9a91f7383cef7cf3c010cf65587789fdc6bdf21634698a5682dc"
+        }
+      ],
+      "links": {
+        "huggingface": "https://huggingface.co/Sapiensinteticos/INBT-Anime-Cel-Style-H3-LoRA",
+        "civitai": "https://civitai.com/models/3038668",
+        "modelscope": "https://www.modelscope.ai/models/borderless/INBT-Anime-Cel-Style-H3-LoRA"
+      },
+      "license": "https://huggingface.co/Sapiensinteticos/INBT-Anime-Cel-Style-H3-LoRA/blob/main/LICENSE",
+      "preview": "previews/INBT-Anime-Cel-Style-H3-LoRA.webp"
+    },
+    {
       "name": "Krea 2 Ad Infinitum",
       "title": "Krea 2 Ad Infinitum · Vintage Ad Illustration LoRA (also MOSS Image)",
       "section": "Illustration and painting",

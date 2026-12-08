@@ -77,6 +77,16 @@ the video your friend shot on their phone<br>
 <sub><a href="https://civitai.com/models/3040960">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Friends-POV-H3-LoRA">Hugging Face</a> · <a href="https://www.modelscope.ai/models/borderless/Friends-POV-H3-LoRA">ModelScope</a></sub>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://huggingface.co/Sapiensinteticos/INBT-Anime-Cel-Style-H3-LoRA"><img src="previews/INBT-Anime-Cel-Style-H3-LoRA.webp" width="400" alt="INBT: 2D anime cel style, bold lineart and flat color"></a><br>
+<b><a href="https://huggingface.co/Sapiensinteticos/INBT-Anime-Cel-Style-H3-LoRA">INBT</a></b><br>
+2D anime cel style, bold lineart and flat color<br>
+<sub>Trigger <code>inbtsint</code> · Runs on MiniMax H3</sub><br>
+<sub><a href="https://civitai.com/models/3038668">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/INBT-Anime-Cel-Style-H3-LoRA">Hugging Face</a> · <a href="https://www.modelscope.ai/models/borderless/INBT-Anime-Cel-Style-H3-LoRA">ModelScope</a></sub>
+</td>
+<td width="50%"></td>
+</tr>
 </table>
 
 ## Illustration and painting
