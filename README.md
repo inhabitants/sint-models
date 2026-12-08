@@ -98,7 +98,7 @@ vintage ad illustration, 1885 to 1948<br>
 
 - **ComfyUI:** each model page says where the file goes, with steps and strength.
 - **Prompts:** every sample on Hugging Face and Civitai keeps the prompt and seed that made it.
-- **New models** open one at a time on Hugging Face and land here the same day.
+- **New models** open one at a time on Hugging Face, then land here.
 
 ## Where they live
 
