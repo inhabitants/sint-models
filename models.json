@@ -508,6 +508,74 @@
       ]
     },
     {
+      "name": "Sint Turntable",
+      "title": "Sint Turntable · 360° Turntable from One Image (MiniMax H3 workflow)",
+      "section": "Video on MiniMax H3",
+      "section_pt": "Vídeo no MiniMax H3",
+      "summary": "a 360° turntable from one image (workflow)",
+      "summary_pt": "giro de 360° a partir de uma imagem só (workflow)",
+      "kind": "lora",
+      "triggers": [],
+      "runs_on": [
+        "MiniMax H3"
+      ],
+      "files": [
+        {
+          "file": "sint-turntable-h3_v2-0-front-back.zip",
+          "runs_on": "MiniMax H3",
+          "version": "v2.0 Front + Back",
+          "mb": 1,
+          "sha256": "21bbb5a838b76dad65f58d8bc45542529d112f5449e1a1f7fa6e37058cbc6043"
+        },
+        {
+          "file": "sint-turntable-h3_v1-0.zip",
+          "runs_on": "MiniMax H3",
+          "version": "v1.0",
+          "mb": 1,
+          "sha256": "11ff67d5875b646634478a99e570239fc2408288ae386557326d8bf8b3300fc2"
+        }
+      ],
+      "links": {
+        "huggingface": "https://huggingface.co/Sapiensinteticos/Sint-Turntable-H3-Workflow",
+        "civitai": "https://civitai.com/models/3050807",
+        "modelscope": null
+      },
+      "license": "https://huggingface.co/Sapiensinteticos/Sint-Turntable-H3-Workflow/blob/main/LICENSE.md",
+      "preview": "previews/Sint-Turntable-H3-Workflow.webp",
+      "media": [
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Sint-Turntable-H3-Workflow/resolve/main/media/01.mp4",
+          "kind": "video",
+          "prompt": "integrated_multimodal_description: [Shot 1] Stylized 3D game asset turntable, a single continuous shot. The dark teal sci-fi loot crate with yellow corner guards shown in the first frame sits on a motorized turntable that is already spinning, at the center of a seamless flat medium-grey studio background. Across the full 5 seconds it rotates around its own vertical axis at a perfectly constant speed, exactly one complete 360-degree revolution, always turning in the same direction, and the rotation never slows down, never pauses and never stops, from the first frame to the last frame: at 1.25 seconds its left side faces the camera in profile, a plain teal side panel with a recessed carry handle, at 2.5 seconds its back sweeps past the camera without stopping, exactly as in the back view keyframe, showing the wide black ventilation grille, the yellow warning triangle below it and the two red indicator lights in the top right corner, at 3.75 seconds its right side faces the camera in profile, a plain teal side panel with a recessed carry handle, and only at the very last frame its front faces the camera again as in the first frame, still in motion. It is a solid rigid object: the lid stays closed, the panels and corner guards keep their shape, only the rotation moves. The glowing cyan lock and the white number 12 on the front and the grille and warning triangle on the back stay sharp and unchanged. The camera is locked off on a tripod at a fixed distance and height and never moves, the product stays centered and the same size in frame, the background stays the same uniform grey, even soft studio light. overall_soundscape: Quiet studio room tone. non_diegetic_music: N/A"
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Sint-Turntable-H3-Workflow/resolve/main/media/02.mp4",
+          "kind": "video",
+          "prompt": "integrated_multimodal_description: [Shot 1] Stylized 3D game asset turntable, a single continuous shot. The treasure chest shown in the first frame stands on an invisible turntable at the center of a seamless flat medium-grey studio background. Across the full 5 seconds it rotates around its own vertical axis at a perfectly constant speed, exactly one complete 360-degree revolution: at 1.25 seconds its left side faces the camera in profile, at 2.5 seconds its back faces the camera, showing the plain back planks and iron bands of the chest, at 3.75 seconds its right side faces the camera in profile, and at 5 seconds it faces the camera again exactly as in the first frame. It is a solid rigid object: the lid, the padlock and the strapped map stay fixed in place, only the rotation moves. The camera is locked off on a tripod at a fixed distance and height and never moves, the subject stays centered and the same size in frame, the background stays the same uniform grey, even soft studio light. overall_soundscape: Quiet studio room tone. non_diegetic_music: N/A"
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Sint-Turntable-H3-Workflow/resolve/main/media/03.mp4",
+          "kind": "video",
+          "prompt": "integrated_multimodal_description: [Shot 1] Stylized 3D game asset turntable, a single continuous shot. The small white and orange robot companion shown in the first frame stands on a motorized turntable that is already spinning, at the center of a seamless flat medium-grey studio background. Across the full 5 seconds it rotates around its own vertical axis at a perfectly constant speed, exactly one complete 360-degree revolution, always turning in the same direction, and the rotation never slows down, never pauses and never stops, from the first frame to the last frame: at 1.25 seconds its left side faces the camera in profile, at 2.5 seconds its back sweeps past the camera without stopping, exactly as in the back view keyframe, showing the boxy orange jetpack with the yellow and black hazard stripe, the two round thrusters at the bottom and the three vent slots on the back of the head, at 3.75 seconds its right side faces the camera in profile, and only at the very last frame its front faces the camera again as in the first frame, still in motion. The robot holds its pose rigid like a figurine on a display stand: head, arms, hands, legs and antenna stay still, only the rotation moves. The number 7 on the chest and the hazard stripe on the jetpack stay sharp and unchanged. The camera is locked off on a tripod at a fixed distance and height and never moves, the subject stays centered and the same size in frame, the background stays the same uniform grey, even soft studio light. overall_soundscape: Quiet studio room tone. non_diegetic_music: N/A"
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Sint-Turntable-H3-Workflow/resolve/main/media/04.jpeg",
+          "kind": "image",
+          "prompt": "integrated_multimodal_description: [Shot 1] Stylized 3D game asset turntable, a single continuous shot. The ranger woman shown in the first frame, in her relaxed A-pose, stands on an invisible turntable at the center of a seamless flat medium-grey studio background. Across the full 5 seconds she rotates around her own vertical axis at a perfectly constant speed, exactly one complete 360-degree revolution: at 1.25 seconds her left side faces the camera in profile, at 2.5 seconds her back faces the camera, showing the quiver of arrows strapped diagonally across her back and the green cloak hanging down behind her, at 3.75 seconds her right side faces the camera in profile, and at 5 seconds she faces the camera again exactly as in the first frame. Her body holds the pose rigid like a statue on a display stand: arms, face, hair and cloak folds stay still, only the rotation moves. The camera is locked off on a tripod at a fixed distance and height and never moves, the subject stays centered and the same size in frame, the background stays the same uniform grey, even soft studio light. overall_soundscape: Quiet studio room tone. non_diegetic_music: N/A"
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Sint-Turntable-H3-Workflow/resolve/main/media/05.jpeg",
+          "kind": "image",
+          "prompt": "integrated_multimodal_description: [Shot 1] Stylized 3D game asset turntable, a single continuous shot. The dark teal sci-fi loot crate with yellow corner guards shown in the first frame sits on a motorized turntable that is already spinning, at the center of a seamless flat medium-grey studio background. Across the full 5 seconds it rotates around its own vertical axis at a perfectly constant speed, exactly one complete 360-degree revolution, always turning in the same direction, and the rotation never slows down, never pauses and never stops, from the first frame to the last frame: at 1.25 seconds its left side faces the camera in profile, a plain teal side panel with a recessed carry handle, at 2.5 seconds its back sweeps past the camera without stopping, exactly as in the back view keyframe, showing the wide black ventilation grille, the yellow warning triangle below it and the two red indicator lights in the top right corner, at 3.75 seconds its right side faces the camera in profile, a plain teal side panel with a recessed carry handle, and only at the very last frame its front faces the camera again as in the first frame, still in motion. It is a solid rigid object: the lid stays closed, the panels and corner guards keep their shape, only the rotation moves. The glowing cyan lock and the white number 12 on the front and the grille and warning triangle on the back stay sharp and unchanged. The camera is locked off on a tripod at a fixed distance and height and never moves, the product stays centered and the same size in frame, the background stays the same uniform grey, even soft studio light. overall_soundscape: Quiet studio room tone. non_diegetic_music: N/A"
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Sint-Turntable-H3-Workflow/resolve/main/media/06.jpeg",
+          "kind": "image",
+          "prompt": "integrated_multimodal_description: [Shot 1] Stylized 3D game asset turntable, a single continuous shot. The treasure chest shown in the first frame stands on an invisible turntable at the center of a seamless flat medium-grey studio background. Across the full 5 seconds it rotates around its own vertical axis at a perfectly constant speed, exactly one complete 360-degree revolution: at 1.25 seconds its left side faces the camera in profile, at 2.5 seconds its back faces the camera, showing the plain back planks and iron bands of the chest, at 3.75 seconds its right side faces the camera in profile, and at 5 seconds it faces the camera again exactly as in the first frame. It is a solid rigid object: the lid, the padlock and the strapped map stay fixed in place, only the rotation moves. The camera is locked off on a tripod at a fixed distance and height and never moves, the subject stays centered and the same size in frame, the background stays the same uniform grey, even soft studio light. overall_soundscape: Quiet studio room tone. non_diegetic_music: N/A"
+        }
+      ]
+    },
+    {
       "name": "Krea 2 Ad Infinitum",
       "title": "Krea 2 Ad Infinitum · Vintage Ad Illustration LoRA (also MOSS Image)",
       "section": "Illustration and painting",

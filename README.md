@@ -85,7 +85,13 @@ the video your friend shot on their phone<br>
 <sub>Trigger <code>inbtsint</code> · Runs on MiniMax H3</sub><br>
 <sub><a href="https://civitai.com/models/3038668">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/INBT-Anime-Cel-Style-H3-LoRA">Hugging Face</a> · <a href="https://www.modelscope.ai/models/borderless/INBT-Anime-Cel-Style-H3-LoRA">ModelScope</a></sub>
 </td>
-<td width="50%"></td>
+<td width="50%" valign="top">
+<a href="https://huggingface.co/Sapiensinteticos/Sint-Turntable-H3-Workflow"><img src="previews/Sint-Turntable-H3-Workflow.webp" width="400" alt="Sint Turntable: a 360° turntable from one image (workflow)"></a><br>
+<b><a href="https://huggingface.co/Sapiensinteticos/Sint-Turntable-H3-Workflow">Sint Turntable</a></b><br>
+a 360° turntable from one image (workflow)<br>
+<sub>Runs on MiniMax H3</sub><br>
+<sub><a href="https://civitai.com/models/3050807">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Sint-Turntable-H3-Workflow">Hugging Face</a></sub>
+</td>
 </tr>
 </table>
 
