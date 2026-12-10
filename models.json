@@ -538,7 +538,7 @@
       "links": {
         "huggingface": "https://huggingface.co/Sapiensinteticos/Sint-Turntable-H3-Workflow",
         "civitai": "https://civitai.com/models/3050807",
-        "modelscope": null
+        "modelscope": "https://www.modelscope.ai/models/borderless/Sint-Turntable-H3-Workflow"
       },
       "license": "https://huggingface.co/Sapiensinteticos/Sint-Turntable-H3-Workflow/blob/main/LICENSE.md",
       "preview": "previews/Sint-Turntable-H3-Workflow.webp",
@@ -658,6 +658,74 @@
           "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Ad-Infinitum-LoRA/resolve/main/media/06.jpeg",
           "kind": "image",
           "prompt": "adnclsk, a woman in a long red coat and a feathered hat lifts a steaming cup with both hands while a black cat rubs against her skirt, half figure, eye level. The only words on the page are the headline \"MIDNIGHT COCOA\" at the top, in bold black period display capitals, and the line \"Warms the Whole House\" in red lettering on a cream panel at the bottom"
+        }
+      ]
+    },
+    {
+      "name": "Sint Angle",
+      "title": "Sint Angle · Move the Camera in One Image, FLUX.3 Klein Edit LoRA",
+      "section": "Edit one image",
+      "section_pt": "Editar uma imagem",
+      "summary": "move the camera in one image, on FLUX.3 Klein",
+      "summary_pt": "move a câmera dentro de uma imagem, no FLUX.3 Klein",
+      "kind": "lora",
+      "triggers": [
+        "Orbit the camera 90 degrees to the right around the subject, so we now see the subject in profile, facing the left edge of the frame",
+        "Orbit the camera 90 degrees to the left around the subject, so we now see the subject in profile, facing the right edge of the frame",
+        "Orbit the camera 180 degrees around the subject, so we now see the subject from behind",
+        "Raise the camera to a bird's-eye view looking straight down at the scene",
+        "Lower the camera to a worm's-eye view from the ground looking up at the scene",
+        "Pull the camera far back to a wide shot of the whole place"
+      ],
+      "runs_on": [
+        "FLUX.3 Klein"
+      ],
+      "files": [
+        {
+          "file": "sint-angle-flux-3-klein_klein-1-0.safetensors",
+          "runs_on": "FLUX.3 Klein",
+          "version": "Klein 1.0",
+          "mb": 77,
+          "sha256": "bdc40f11cc1ea8c3003454b6e3336713bbde7f7308b67fafa453a34b83578e00"
+        }
+      ],
+      "links": {
+        "huggingface": "https://huggingface.co/Sapiensinteticos/Sint-Angle-FLUX-3-Klein-LoRA",
+        "civitai": "https://civitai.com/models/3055122",
+        "modelscope": null
+      },
+      "license": "https://huggingface.co/Sapiensinteticos/Sint-Angle-FLUX-3-Klein-LoRA/blob/main/LICENSE.md",
+      "preview": "previews/Sint-Angle-FLUX-3-Klein-LoRA.webp",
+      "media": [
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Sint-Angle-FLUX-3-Klein-LoRA/resolve/main/media/01.jpeg",
+          "kind": "image",
+          "prompt": "<ref_image_1> Orbit the camera 90 degrees to the left around the subject, so we now see the subject in profile, facing the right edge of the frame. In this realistic photograph, an adult woman with a short black bob and a blunt fringe, a silver hoop earring and a charcoal wool coat stands by a rain-streaked window in a night tram, lit by cyan and orange neon reflections. <ref_image_1> Lower the camera to a worm's-eye view from the ground looking up at the scene. In this realistic photograph, an adult woman with a short black bob and a blunt fringe, a silver hoop earring and a charcoal wool coat stands by a rain-streaked window in a night tram, lit by cyan and orange neon reflections. <ref_image_1> Orbit the camera 90 degrees to the right around the subject, so we now see the subject in profile, facing the left edge of the frame. In this realistic photograph, an adult woman with a short black bob and a blunt fringe, a silver hoop earring and a charcoal wool coat stands by a rain-streaked window in a night tram, lit by cyan and orange neon reflections."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Sint-Angle-FLUX-3-Klein-LoRA/resolve/main/media/02.jpeg",
+          "kind": "image",
+          "prompt": "<ref_image_1> Orbit the camera 90 degrees to the right around the subject, so we now see the subject in profile, facing the left edge of the frame. In this stylized 3D game character render, an adult woman ranger in a green hooded cloak, brown leather corset and bracers, with a quiver of arrows and a coiled rope at her hip, stands in a relaxed A-pose on a seamless flat grey studio background with even soft light. <ref_image_1> Orbit the camera 90 degrees to the left around the subject, so we now see the subject in profile, facing the right edge of the frame. In this stylized 3D game character render, an adult woman ranger in a green hooded cloak, brown leather corset and bracers, with a quiver of arrows and a coiled rope at her hip, stands in a relaxed A-pose on a seamless flat grey studio background with even soft light. <ref_image_1> Raise the camera to a bird's-eye view looking straight down at the scene. In this stylized 3D game character render, an adult woman ranger in a green hooded cloak, brown leather corset and bracers, with a quiver of arrows and a coiled rope at her hip, stands in a relaxed A-pose on a seamless flat grey studio background with even soft light. <ref_image_1> Lower the camera to a worm's-eye view from the ground looking up at the scene. In this stylized 3D game character render, an adult woman ranger in a green hooded cloak, brown leather corset and bracers, with a quiver of arrows and a coiled rope at her hip, stands in a relaxed A-pose on a seamless flat grey studio background with even soft light. <ref_image_1> Orbit the camera 180 degrees around the subject, so we now see the subject from behind. In this stylized 3D game character render, an adult woman ranger in a green hooded cloak, brown leather corset and bracers, with a quiver of arrows and a coiled rope at her hip, stands in a relaxed A-pose on a seamless flat grey studio background with even soft light."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Sint-Angle-FLUX-3-Klein-LoRA/resolve/main/media/03.jpeg",
+          "kind": "image",
+          "prompt": "<ref_image_1> Raise the camera to a bird's-eye view looking straight down at the scene. In this digital illustration with clean black ink outlines and flat cel shading, an adult woman with crimson hair fading to hot pink, golden eyes and freckles, a black choker and a measuring tape around her neck, sits at a cluttered sewing workbench with an old sewing machine in a small workshop at dusk, lit by a warm lamp and the dusk window."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Sint-Angle-FLUX-3-Klein-LoRA/resolve/main/media/04.jpeg",
+          "kind": "image",
+          "prompt": "<ref_image_1> Lower the camera to a worm's-eye view from the ground looking up at the scene. In this digital illustration with clean black ink outlines and flat cel shading, an adult woman with crimson hair fading to hot pink, golden eyes and freckles, a black choker and a measuring tape around her neck, sits at a cluttered sewing workbench with an old sewing machine in a small workshop at dusk, lit by a warm lamp and the dusk window."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Sint-Angle-FLUX-3-Klein-LoRA/resolve/main/media/05.jpeg",
+          "kind": "image",
+          "prompt": "<ref_image_1> Pull the camera far back to a wide shot of the whole place. In this digital illustration with clean black ink outlines and flat cel shading, an adult woman with crimson hair fading to hot pink, golden eyes and freckles, a black choker and a measuring tape around her neck, sits at a cluttered sewing workbench with an old sewing machine in a small workshop at dusk, lit by a warm lamp and the dusk window."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Sint-Angle-FLUX-3-Klein-LoRA/resolve/main/media/06.jpeg",
+          "kind": "image",
+          "prompt": "<ref_image_1> Pull the camera far back to a wide shot of the whole place. In this realistic photograph, an adult woman with a short black bob and a blunt fringe, a silver hoop earring and a charcoal wool coat stands by a rain-streaked window in a night tram, lit by cyan and orange neon reflections."
         }
       ]
     }

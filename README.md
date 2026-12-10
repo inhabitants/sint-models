@@ -1,8 +1,8 @@
-<a href="https://www.sapiensinteticos.com/"><img src="assets/banner.png" alt="Sint.fyi: open models for Krea 2, MiniMax H3, Z-Image Turbo and MOSS Image by Sapiens Sintéticos" width="100%"></a>
+<a href="https://www.sapiensinteticos.com/"><img src="assets/banner.png" alt="Sint.fyi: open models for Krea 2, MiniMax H3, Z-Image Turbo, MOSS Image and FLUX.3 Klein by Sapiens Sintéticos" width="100%"></a>
 
 # Sint.fyi models
 
-Open models for Krea 2, MiniMax H3, Z-Image Turbo and MOSS Image. Each one does one job, and every sample on its page carries the prompt that made it: paste it, then change the subject.
+Open models for Krea 2, MiniMax H3, Z-Image Turbo, MOSS Image and FLUX.3 Klein. Each one does one job, and every sample on its page carries the prompt that made it: paste it, then change the subject.
 
 The files live on Hugging Face, Civitai and ModelScope. This repo is the map, and [`models.json`](models.json) is the same map for agents and scripts.
 
@@ -90,7 +90,7 @@ the video your friend shot on their phone<br>
 <b><a href="https://huggingface.co/Sapiensinteticos/Sint-Turntable-H3-Workflow">Sint Turntable</a></b><br>
 a 360° turntable from one image (workflow)<br>
 <sub>Runs on MiniMax H3</sub><br>
-<sub><a href="https://civitai.com/models/3050807">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Sint-Turntable-H3-Workflow">Hugging Face</a></sub>
+<sub><a href="https://civitai.com/models/3050807">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Sint-Turntable-H3-Workflow">Hugging Face</a> · <a href="https://www.modelscope.ai/models/borderless/Sint-Turntable-H3-Workflow">ModelScope</a></sub>
 </td>
 </tr>
 </table>
@@ -105,6 +105,21 @@ a 360° turntable from one image (workflow)<br>
 vintage ad illustration, 1885 to 1948<br>
 <sub>Triggers <code>adincsint</code> <code>adnclsk</code> · Runs on Krea 2 and MOSS Image</sub><br>
 <sub><a href="https://civitai.com/models/3039759">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Krea-2-Ad-Infinitum-LoRA">Hugging Face</a> · <a href="https://www.modelscope.ai/models/borderless/Krea-2-Ad-Infinitum-LoRA">ModelScope</a></sub>
+</td>
+<td width="50%"></td>
+</tr>
+</table>
+
+## Edit one image
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://huggingface.co/Sapiensinteticos/Sint-Angle-FLUX-3-Klein-LoRA"><img src="previews/Sint-Angle-FLUX-3-Klein-LoRA.webp" width="400" alt="Sint Angle: move the camera in one image, on FLUX.3 Klein"></a><br>
+<b><a href="https://huggingface.co/Sapiensinteticos/Sint-Angle-FLUX-3-Klein-LoRA">Sint Angle</a></b><br>
+move the camera in one image, on FLUX.3 Klein<br>
+<sub>Triggers <code>Orbit the camera 90 degrees to the right around the subject, so we now see the subject in profile, facing the left edge of the frame</code> <code>Orbit the camera 90 degrees to the left around the subject, so we now see the subject in profile, facing the right edge of the frame</code> <code>Orbit the camera 180 degrees around the subject, so we now see the subject from behind</code> <code>Raise the camera to a bird's-eye view looking straight down at the scene</code> · Runs on FLUX.3 Klein</sub><br>
+<sub><a href="https://civitai.com/models/3055122">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Sint-Angle-FLUX-3-Klein-LoRA">Hugging Face</a></sub>
 </td>
 <td width="50%"></td>
 </tr>
