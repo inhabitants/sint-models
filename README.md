@@ -106,7 +106,13 @@ vintage ad illustration, 1885 to 1948<br>
 <sub>Triggers <code>adincsint</code> <code>adnclsk</code> · Runs on Krea 2 and MOSS Image</sub><br>
 <sub><a href="https://civitai.com/models/3039759">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Krea-2-Ad-Infinitum-LoRA">Hugging Face</a> · <a href="https://www.modelscope.ai/models/borderless/Krea-2-Ad-Infinitum-LoRA">ModelScope</a></sub>
 </td>
-<td width="50%"></td>
+<td width="50%" valign="top">
+<a href="https://huggingface.co/Sapiensinteticos/Krea-2-Golden-Age-Fairy-Tale-LoRA"><img src="previews/Krea-2-Golden-Age-Fairy-Tale-LoRA.webp" width="400" alt="Krea 2 Golden Age Fairy Tale: ink and watercolor storybook plates"></a><br>
+<b><a href="https://huggingface.co/Sapiensinteticos/Krea-2-Golden-Age-Fairy-Tale-LoRA">Krea 2 Golden Age Fairy Tale</a></b><br>
+ink and watercolor storybook plates<br>
+<sub>Trigger <code>dulacsint</code> · Runs on Krea 2</sub><br>
+<sub><a href="https://civitai.com/models/3061044">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Krea-2-Golden-Age-Fairy-Tale-LoRA">Hugging Face</a></sub>
+</td>
 </tr>
 </table>
 

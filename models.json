@@ -662,6 +662,69 @@
       ]
     },
     {
+      "name": "Krea 2 Golden Age Fairy Tale",
+      "title": "Krea 2 Golden Age Fairy Tale · Ink and Watercolor Storybook Plates (Rackham, Dulac)",
+      "section": "Illustration and painting",
+      "section_pt": "Ilustração e pintura",
+      "summary": "ink and watercolor storybook plates",
+      "summary_pt": "pranchas de livro de conto em nanquim e aquarela",
+      "kind": "lora",
+      "triggers": [
+        "dulacsint"
+      ],
+      "runs_on": [
+        "Krea 2"
+      ],
+      "files": [
+        {
+          "file": "krea-2-golden-age-fairy-tale_krea-1-0.safetensors",
+          "runs_on": "Krea 2",
+          "version": "Krea 1.0",
+          "mb": 218,
+          "sha256": "9f3dd608a2cf45083be822833fb3b284e53b98e515b2947c39da63c5594d886d"
+        }
+      ],
+      "links": {
+        "huggingface": "https://huggingface.co/Sapiensinteticos/Krea-2-Golden-Age-Fairy-Tale-LoRA",
+        "civitai": "https://civitai.com/models/3061044",
+        "modelscope": null
+      },
+      "license": "https://huggingface.co/Sapiensinteticos/Krea-2-Golden-Age-Fairy-Tale-LoRA/blob/main/LICENSE.md",
+      "preview": "previews/Krea-2-Golden-Age-Fairy-Tale-LoRA.webp",
+      "media": [
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Golden-Age-Fairy-Tale-LoRA/resolve/main/media/01.jpeg",
+          "kind": "image",
+          "prompt": "dulacsint, a tall beast in a velvet coat and a young woman in a long blue gown walk slowly through a frozen rose garden at the foot of a gloomy castle, one red rose still blooming, full figure."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Golden-Age-Fairy-Tale-LoRA/resolve/main/media/02.jpeg",
+          "kind": "image",
+          "prompt": "dulacsint, an old emperor lies pale and still in a great carved bed hung with embroidered silk, Death in a dark hooded robe sits on the edge of the bed holding the emperor's golden crown, and a small grey nightingale sings on a branch outside the open window under the moon, medium shot."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Golden-Age-Fairy-Tale-LoRA/resolve/main/media/03.jpeg",
+          "kind": "image",
+          "prompt": "dulacsint, the Snow Queen, tall and pale in a gown of frost, drives a white sleigh drawn by two great white horses across a snowfield under a sky of falling stars, wide view."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Golden-Age-Fairy-Tale-LoRA/resolve/main/media/04.jpeg",
+          "kind": "image",
+          "prompt": "dulacsint, a princess in a white nightgown lies awake on top of a towering stack of twenty mattresses and twenty eiderdown quilts in a tall stone bedchamber, an old queen peers in at the doorway holding a candle, and a single small green pea rests under the lowest mattress, full view, low angle."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Golden-Age-Fairy-Tale-LoRA/resolve/main/media/05.jpeg",
+          "kind": "image",
+          "prompt": "dulacsint, a bearded fisherman kneels on a rocky shore at dusk before a brass jar caught in his net, and a towering genie made of smoke rises out of the open jar above him, wide view."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Golden-Age-Fairy-Tale-LoRA/resolve/main/media/06.jpeg",
+          "kind": "image",
+          "prompt": "dulacsint, a woman in a long hooded cloak walks alone through a moonlit birch forest, a lantern in her raised hand, an owl watching from a branch above her, full figure, low angle."
+        }
+      ]
+    },
+    {
       "name": "Sint Angle",
       "title": "Sint Angle · Move the Camera in One Image, FLUX.3 Klein Edit LoRA",
       "section": "Edit one image",
