@@ -38,7 +38,7 @@ tileable game textures<br>
 <b><a href="https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Poses-LoRA">Krea 2 Sint Poses</a></b><br>
 hard poses, one trigger each<br>
 <sub>Triggers <code>sintpose_alongamento</code> <code>sintpose_pouso</code> <code>sintpose_debrucos</code> · Runs on Krea 2</sub><br>
-<sub><a href="https://civitai.com/models/3069226">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Poses-LoRA">Hugging Face</a></sub>
+<sub><a href="https://civitai.com/models/3069226">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Poses-LoRA">Hugging Face</a> · <a href="https://www.modelscope.ai/models/borderless/Krea-2-Sint-Poses-LoRA">ModelScope</a></sub>
 </td>
 </tr>
 </table>
@@ -113,6 +113,16 @@ ink and watercolor storybook plates<br>
 <sub>Trigger <code>dulacsint</code> · Runs on Krea 2</sub><br>
 <sub><a href="https://civitai.com/models/3061044">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Krea-2-Golden-Age-Fairy-Tale-LoRA">Hugging Face</a></sub>
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://huggingface.co/Sapiensinteticos/Krea-2-Tinta-Bestiary-LoRA"><img src="previews/Krea-2-Tinta-Bestiary-LoRA.webp" width="400" alt="Krea 2 Tinta Bestiary: everyday objects that walk, in ink"></a><br>
+<b><a href="https://huggingface.co/Sapiensinteticos/Krea-2-Tinta-Bestiary-LoRA">Krea 2 Tinta Bestiary</a></b><br>
+everyday objects that walk, in ink<br>
+<sub>Trigger <code>tintasint</code> · Runs on Krea 2 and MOSS Image</sub><br>
+<sub><a href="https://civitai.com/models/3047205">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Krea-2-Tinta-Bestiary-LoRA">Hugging Face</a></sub>
+</td>
+<td width="50%"></td>
 </tr>
 </table>
 

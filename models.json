@@ -255,7 +255,7 @@
       "links": {
         "huggingface": "https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Poses-LoRA",
         "civitai": "https://civitai.com/models/3069226",
-        "modelscope": null
+        "modelscope": "https://www.modelscope.ai/models/borderless/Krea-2-Sint-Poses-LoRA"
       },
       "license": "https://huggingface.co/Sapiensinteticos/Krea-2-Sint-Poses-LoRA/blob/main/LICENSE.md",
       "preview": "previews/Krea-2-Sint-Poses-LoRA.webp",
@@ -721,6 +721,77 @@
           "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Golden-Age-Fairy-Tale-LoRA/resolve/main/media/06.jpeg",
           "kind": "image",
           "prompt": "dulacsint, a woman in a long hooded cloak walks alone through a moonlit birch forest, a lantern in her raised hand, an owl watching from a branch above her, full figure, low angle."
+        }
+      ]
+    },
+    {
+      "name": "Krea 2 Tinta Bestiary",
+      "title": "Krea 2 Tinta Bestiary · Ink Bestiary of Walking Objects (also MOSS Image)",
+      "section": "Illustration and painting",
+      "section_pt": "Ilustração e pintura",
+      "summary": "everyday objects that walk, in ink",
+      "summary_pt": "objetos do dia a dia que andam, em nanquim",
+      "kind": "lora",
+      "triggers": [
+        "tintasint"
+      ],
+      "runs_on": [
+        "Krea 2",
+        "MOSS Image"
+      ],
+      "files": [
+        {
+          "file": "krea-2-tinta-bestiary_moss-1-0.safetensors",
+          "runs_on": "MOSS Image",
+          "version": "MOSS 1.0",
+          "mb": 138,
+          "sha256": "c6b9ed755b61bf4b39438e604a0bb48c0d88f0b978fa73263aed61b824d148e7"
+        },
+        {
+          "file": "krea-2-tinta-bestiary_krea-1-0.safetensors",
+          "runs_on": "Krea 2",
+          "version": "Krea 1.0",
+          "mb": 218,
+          "sha256": "c278b17fd9cff5b24ac75e05b15a71a791ec2c1803edd87a0b769c67aebaca14"
+        }
+      ],
+      "links": {
+        "huggingface": "https://huggingface.co/Sapiensinteticos/Krea-2-Tinta-Bestiary-LoRA",
+        "civitai": "https://civitai.com/models/3047205",
+        "modelscope": null
+      },
+      "license": "https://huggingface.co/Sapiensinteticos/Krea-2-Tinta-Bestiary-LoRA/blob/main/LICENSE.md",
+      "preview": "previews/Krea-2-Tinta-Bestiary-LoRA.webp",
+      "media": [
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Tinta-Bestiary-LoRA/resolve/main/media/01.jpeg",
+          "kind": "image",
+          "prompt": "tintasint, Hourmoth, a large moth whose wings are two clock faces with bent hands, a pendulum hanging from its body, perched on a broken sundial."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Tinta-Bestiary-LoRA/resolve/main/media/02.jpeg",
+          "kind": "image",
+          "prompt": "tintasint, Hourmoth, a large moth whose wings are two clock faces with bent hands, a pendulum hanging from its body, perched on a broken sundial."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Tinta-Bestiary-LoRA/resolve/main/media/03.jpeg",
+          "kind": "image",
+          "prompt": "tintasint, Lampwick, a walking street lamp with long heron legs and a glass head with a small flame inside, a folded ladder strapped to its back. It bends down to light a candle on the ground."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Tinta-Bestiary-LoRA/resolve/main/media/04.jpeg",
+          "kind": "image",
+          "prompt": "tintasint, Lampwick, a walking street lamp with long heron legs and a glass head with a small flame inside, a folded ladder strapped to its back. It bends down to light a candle on the ground."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Tinta-Bestiary-LoRA/resolve/main/media/05.jpeg",
+          "kind": "image",
+          "prompt": "tintasint, Kettlewren, a dented copper kettle standing on two thin stork legs, its curved spout raised like a neck, a puff of steam for a crest. It carries a tray of small teacups on one thin arm and pours into one of them."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Tinta-Bestiary-LoRA/resolve/main/media/06.jpeg",
+          "kind": "image",
+          "prompt": "tintasint, Kettlewren, a dented copper kettle standing on two thin stork legs, its curved spout raised like a neck, a puff of steam for a crest. It carries a tray of small teacups on one thin arm and pours into one of them."
         }
       ]
     },
