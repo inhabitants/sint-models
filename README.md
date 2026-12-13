@@ -93,6 +93,16 @@ a 360° turntable from one image (workflow)<br>
 <sub><a href="https://civitai.com/models/3050807">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Sint-Turntable-H3-Workflow">Hugging Face</a> · <a href="https://www.modelscope.ai/models/borderless/Sint-Turntable-H3-Workflow">ModelScope</a></sub>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://huggingface.co/Sapiensinteticos/Batkin-H3-LoRA"><img src="previews/Batkin-H3-LoRA.webp" width="400" alt="Batkin: a black kitten with bat wings"></a><br>
+<b><a href="https://huggingface.co/Sapiensinteticos/Batkin-H3-LoRA">Batkin</a></b><br>
+a black kitten with bat wings<br>
+<sub>Trigger <code>b4tk1n</code> · Runs on MiniMax H3</sub><br>
+<sub><a href="https://civitai.com/models/3040516">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Batkin-H3-LoRA">Hugging Face</a></sub>
+</td>
+<td width="50%"></td>
+</tr>
 </table>
 
 ## Illustration and painting

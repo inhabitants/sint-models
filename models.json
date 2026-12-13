@@ -576,6 +576,64 @@
       ]
     },
     {
+      "name": "Batkin",
+      "title": "Batkin · Winged Black Kitten, MiniMax H3 LoRA",
+      "section": "Video on MiniMax H3",
+      "section_pt": "Vídeo no MiniMax H3",
+      "summary": "a black kitten with bat wings",
+      "summary_pt": "um gatinho preto com asa de morcego",
+      "kind": "lora",
+      "triggers": [
+        "b4tk1n"
+      ],
+      "runs_on": [
+        "MiniMax H3"
+      ],
+      "files": [
+        {
+          "file": "batkin-h3_h3-v1.safetensors",
+          "runs_on": "MiniMax H3",
+          "version": "H3 V1",
+          "mb": 591,
+          "sha256": "93925548350ac4589da5b70879e644840f94d00f8e3a3fa96154eeab2c6b9eae"
+        }
+      ],
+      "links": {
+        "huggingface": "https://huggingface.co/Sapiensinteticos/Batkin-H3-LoRA",
+        "civitai": "https://civitai.com/models/3040516",
+        "modelscope": null
+      },
+      "license": "https://huggingface.co/Sapiensinteticos/Batkin-H3-LoRA/blob/main/LICENSE",
+      "preview": "previews/Batkin-H3-LoRA.webp",
+      "media": [
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Batkin-H3-LoRA/resolve/main/media/01.mp4",
+          "kind": "video",
+          "prompt": "integrated_multimodal_description: [Shot 1] Live-action, a vertical first-person smartphone shot looking down into a plastic laundry basket full of warm white towels on a bedroom floor in the morning, handheld with small natural shake. b4tk1n lies curled up in the middle of the towels, wrapped in its own two wings like a little blanket, only its face and ears showing. The human hand at the bottom right lifts the corner of a white towel off it and pulls back out of frame. b4tk1n blinks its sleepy amber eyes open, gives a huge slow yawn with its tiny pink tongue curling, then stretches both wings wide open across the white towels, the thin black membranes glowing amber with veins where the window light passes through them. It wraps its two wings back around its body like a little blanket, nestles its chin down into the towels and closes its eyes again. Soft morning window light comes from the side. overall_soundscape: Quiet bedroom morning tone, the soft rustle of fluffy towels, a tiny squeaky yawn, and the leathery swish of wings unfolding. non_diegetic_music: N/A"
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Batkin-H3-LoRA/resolve/main/media/02.mp4",
+          "kind": "video",
+          "prompt": "integrated_multimodal_description: [Shot 1] Live-action, a vertical smartphone shot from a low angle in a backyard garden at golden hour, handheld with small natural shake. b4tk1n sits in tall soft green grass dotted with small white daisies, its two wings folded around its chest like a little cape, warm low sunlight behind it rim-lighting its fur and ears. A small yellow butterfly flutters down and lands right on its nose. b4tk1n goes cross-eyed staring at it, holds perfectly still, then lets out a tiny sneeze that flicks both wings half open, the thin black membranes glowing amber with veins in the backlight, and the butterfly flutters away. b4tk1n folds its two wings back around its chest like a little cape, shakes its head, and looks into the lens with a startled face. Golden sunset light and floating pollen fill the air. overall_soundscape: Evening garden ambience with birdsong and insects buzzing, grass rustling, a tiny kitten sneeze, and a soft leathery flick of wings. non_diegetic_music: N/A"
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Batkin-H3-LoRA/resolve/main/media/03.mp4",
+          "kind": "video",
+          "prompt": "integrated_multimodal_description: [Shot 1] Live-action, a vertical smartphone close shot in an ordinary home kitchen in the afternoon, handheld with small natural shake. b4tk1n sits on the wooden kitchen counter next to a fruit bowl, its two wings folded around its chest like a little cape, its mouth and chin smeared with mashed banana, a half-eaten banana lying in front of it. b4tk1n licks the banana off its lips with its tiny pink tongue, its two wings still folded around its chest like a little cape. The human hand at the right edge brings the folded paper napkin to its face and gently wipes its mouth and chin; b4tk1n squeezes its eyes shut and scrunches up its face, ears flattening, its two wings still folded around its chest like a little cape. The hand moves away out of the right edge; b4tk1n gives a quick little head shake, whiskers bouncing, then looks straight into the lens with wide guilty amber eyes and lets out a tiny high mew, its two wings still folded around its chest like a little cape. Soft daylight falls from the window on the left onto its face. overall_soundscape: Kitchen room tone with a fridge hum, the soft scrape of paper napkin on fur, a tiny lip smack, and b4tk1n's tiny high mew. non_diegetic_music: N/A"
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Batkin-H3-LoRA/resolve/main/media/04.mp4",
+          "kind": "video",
+          "prompt": "integrated_multimodal_description: [Shot 1] Live-action, a vertical smartphone shot from a slightly high angle, handheld. b4tk1n sits upright on a light grey fabric sofa cushion in a living room, its two wings folded around its chest like a little cape. The human hand resting on the cushion at the lower right edge lifts and wiggles its fingers in front of it. b4tk1n tilts its head toward the fingers, spreads both wings wide open and lets out a tiny high mew. The hand pulls back out of the right edge, and b4tk1n folds its two wings back around its chest like a little cape and looks straight into the lens. Soft daylight falls from the window on the right. The camera holds a mostly static shot with slight handheld shake. overall_soundscape: Quiet living room tone, the soft rustle of the sofa fabric as it moves its wings, and b4tk1n's tiny high mew. non_diegetic_music: N/A"
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Batkin-H3-LoRA/resolve/main/media/05.mp4",
+          "kind": "video",
+          "prompt": "integrated_multimodal_description: [Shot 1] Live-action, a medium close-up from a slightly high angle, handheld. b4tk1n, a small black creature, sits upright on a grey linen sofa cushion in a sunlit living room, its two wings folded around its chest like a little cape and its back legs tucked under it. A woman's hand with a light skin tone, short natural nails and a thin silver ring enters from the right edge holding a small red felt ball in front of it. b4tk1n follows the ball with its eyes, spreads both wings wide open and lets out a tiny high mew. The hand pulls back out of the right edge, and b4tk1n folds its two wings back around its chest like a little cape and looks straight into the lens. Soft afternoon light falls from a window on the left. The camera holds a mostly static shot with slight handheld shake. overall_soundscape: Quiet living room tone, the soft rustle of the sofa fabric as it moves its wings, and b4tk1n's tiny high mew. non_diegetic_music: N/A"
+        }
+      ]
+    },
+    {
       "name": "Krea 2 Ad Infinitum",
       "title": "Krea 2 Ad Infinitum · Vintage Ad Illustration LoRA (also MOSS Image)",
       "section": "Illustration and painting",
