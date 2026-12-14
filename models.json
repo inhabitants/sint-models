@@ -884,7 +884,7 @@
       "links": {
         "huggingface": "https://huggingface.co/Sapiensinteticos/Sint-Angle-FLUX-3-Klein-LoRA",
         "civitai": "https://civitai.com/models/3055122",
-        "modelscope": null
+        "modelscope": "https://www.modelscope.ai/models/borderless/Sint-Angle-FLUX-3-Klein-LoRA"
       },
       "license": "https://huggingface.co/Sapiensinteticos/Sint-Angle-FLUX-3-Klein-LoRA/blob/main/LICENSE.md",
       "preview": "previews/Sint-Angle-FLUX-3-Klein-LoRA.webp",
@@ -918,6 +918,69 @@
           "url": "https://huggingface.co/Sapiensinteticos/Sint-Angle-FLUX-3-Klein-LoRA/resolve/main/media/06.jpeg",
           "kind": "image",
           "prompt": "<ref_image_1> Pull the camera far back to a wide shot of the whole place. In this realistic photograph, an adult woman with a short black bob and a blunt fringe, a silver hoop earring and a charcoal wool coat stands by a rain-streaked window in a night tram, lit by cyan and orange neon reflections."
+        }
+      ]
+    },
+    {
+      "name": "Krea 2 Biofoto",
+      "title": "Krea 2 Biofoto · Field Photography of Invented Wildlife",
+      "section": "Photo and film",
+      "section_pt": "Foto e filme",
+      "summary": "field photography of wildlife that never existed",
+      "summary_pt": "foto de campo de bicho que nunca existiu",
+      "kind": "lora",
+      "triggers": [
+        "biofotosint"
+      ],
+      "runs_on": [
+        "Krea 2"
+      ],
+      "files": [
+        {
+          "file": "krea-2-biofoto_krea-1-0.safetensors",
+          "runs_on": "Krea 2",
+          "version": "Krea 1.0",
+          "mb": 218,
+          "sha256": "31003cc9adb5b88a2e650646af86b2b06e6c809bcd8a399e13471effe5c5a06b"
+        }
+      ],
+      "links": {
+        "huggingface": "https://huggingface.co/Sapiensinteticos/Krea-2-Biofoto-LoRA",
+        "civitai": "https://civitai.com/models/3052652",
+        "modelscope": null
+      },
+      "license": "https://huggingface.co/Sapiensinteticos/Krea-2-Biofoto-LoRA/blob/main/LICENSE.md",
+      "preview": "previews/Krea-2-Biofoto-LoRA.webp",
+      "media": [
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Biofoto-LoRA/resolve/main/media/01.jpeg",
+          "kind": "image",
+          "prompt": "biofotosint, a slender lizard gliding between two mossy trunks in a cloud forest, thin orange skin membranes stretched between its front and hind legs, long tail held straight as a rudder, backlit by the low morning sun so the membranes glow, mist behind, 400mm telephoto."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Biofoto-LoRA/resolve/main/media/02.jpeg",
+          "kind": "image",
+          "prompt": "biofotosint, extreme close-up of the head of a small desert beetle whose black shell is covered in tiny glassy domes, each holding a bead of fog water, bronze compound eyes, sand grains on the forelegs, low early morning side light, 100mm macro, focus on the eye."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Biofoto-LoRA/resolve/main/media/03.jpeg",
+          "kind": "image",
+          "prompt": "biofotosint, a snowy owl (Bubo scandiacus) landing on a wooden fence post in falling snow, wings spread wide, talons forward, yellow eyes on the camera, 600mm telephoto."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Biofoto-LoRA/resolve/main/media/04.jpeg",
+          "kind": "image",
+          "prompt": "biofotosint, a palm-sized sea slug with frilled orange and yellow gill plumes shaped like flames along its back and two blue horns, crawling across a kelp blade underwater, particles in the water, underwater strobe light, 60mm macro."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Biofoto-LoRA/resolve/main/media/05.jpeg",
+          "kind": "image",
+          "prompt": "biofotosint, a tiny hummingbird-like bird with a long curved bill and throat feathers shaped like overlapping copper scales, hovering at a red tubular flower, wings frozen by high-speed flash, dark rainforest behind, 400mm telephoto."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Biofoto-LoRA/resolve/main/media/06.jpeg",
+          "kind": "image",
+          "prompt": "biofotosint, a frog with skin like a dead brown leaf, a pointed leaf-tip snout and fine vein lines running down its back, sitting in the leaf litter of a rainforest floor, almost invisible among the leaves, low side light, 100mm macro."
         }
       ]
     }

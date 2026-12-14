@@ -145,7 +145,22 @@ everyday objects that walk, in ink<br>
 <b><a href="https://huggingface.co/Sapiensinteticos/Sint-Angle-FLUX-3-Klein-LoRA">Sint Angle</a></b><br>
 move the camera in one image, on FLUX.3 Klein<br>
 <sub>Triggers <code>Orbit the camera 90 degrees to the right around the subject, so we now see the subject in profile, facing the left edge of the frame</code> <code>Orbit the camera 90 degrees to the left around the subject, so we now see the subject in profile, facing the right edge of the frame</code> <code>Orbit the camera 180 degrees around the subject, so we now see the subject from behind</code> <code>Raise the camera to a bird's-eye view looking straight down at the scene</code> · Runs on FLUX.3 Klein</sub><br>
-<sub><a href="https://civitai.com/models/3055122">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Sint-Angle-FLUX-3-Klein-LoRA">Hugging Face</a></sub>
+<sub><a href="https://civitai.com/models/3055122">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Sint-Angle-FLUX-3-Klein-LoRA">Hugging Face</a> · <a href="https://www.modelscope.ai/models/borderless/Sint-Angle-FLUX-3-Klein-LoRA">ModelScope</a></sub>
+</td>
+<td width="50%"></td>
+</tr>
+</table>
+
+## Photo and film
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://huggingface.co/Sapiensinteticos/Krea-2-Biofoto-LoRA"><img src="previews/Krea-2-Biofoto-LoRA.webp" width="400" alt="Krea 2 Biofoto: field photography of wildlife that never existed"></a><br>
+<b><a href="https://huggingface.co/Sapiensinteticos/Krea-2-Biofoto-LoRA">Krea 2 Biofoto</a></b><br>
+field photography of wildlife that never existed<br>
+<sub>Trigger <code>biofotosint</code> · Runs on Krea 2</sub><br>
+<sub><a href="https://civitai.com/models/3052652">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Krea-2-Biofoto-LoRA">Hugging Face</a></sub>
 </td>
 <td width="50%"></td>
 </tr>
