@@ -132,7 +132,13 @@ everyday objects that walk, in ink<br>
 <sub>Trigger <code>tintasint</code> · Runs on Krea 2 and MOSS Image</sub><br>
 <sub><a href="https://civitai.com/models/3047205">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Krea-2-Tinta-Bestiary-LoRA">Hugging Face</a></sub>
 </td>
-<td width="50%"></td>
+<td width="50%" valign="top">
+<a href="https://huggingface.co/Sapiensinteticos/Ad-Infinitum-Press-MOSS-Image"><img src="previews/Ad-Infinitum-Press-MOSS-Image.webp" width="400" alt="MOSS Ad Infinitum Press: the vintage ad page merged into MOSS Image, no LoRA to load (checkpoint)"></a><br>
+<b><a href="https://huggingface.co/Sapiensinteticos/Ad-Infinitum-Press-MOSS-Image">MOSS Ad Infinitum Press</a></b><br>
+the vintage ad page merged into MOSS Image, no LoRA to load (checkpoint)<br>
+<sub>Runs on MOSS Image</sub><br>
+<sub><a href="https://civitai.com/models/3046306">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Ad-Infinitum-Press-MOSS-Image">Hugging Face</a></sub>
+</td>
 </tr>
 </table>
 

@@ -854,6 +854,67 @@
       ]
     },
     {
+      "name": "MOSS Ad Infinitum Press",
+      "title": "MOSS Ad Infinitum Press · Vintage Ad Posters, 1885-1948",
+      "section": "Illustration and painting",
+      "section_pt": "Ilustração e pintura",
+      "summary": "the vintage ad page merged into MOSS Image, no LoRA to load (checkpoint)",
+      "summary_pt": "a página de anúncio antigo fundida no MOSS Image, sem LoRA pra carregar (checkpoint)",
+      "kind": "lora",
+      "triggers": [],
+      "runs_on": [
+        "MOSS Image"
+      ],
+      "files": [
+        {
+          "file": "ad-infinitum-press-moss-image_moss-1-0-classic.safetensors",
+          "runs_on": "MOSS Image",
+          "version": "MOSS 1.0 Classic",
+          "mb": 5163,
+          "sha256": "4dc982d429571a9b05881a967baf3ed1cb7e5ce2a5f24d184f012763977bbfee"
+        }
+      ],
+      "links": {
+        "huggingface": "https://huggingface.co/Sapiensinteticos/Ad-Infinitum-Press-MOSS-Image",
+        "civitai": "https://civitai.com/models/3046306",
+        "modelscope": null
+      },
+      "license": "https://huggingface.co/Sapiensinteticos/Ad-Infinitum-Press-MOSS-Image/blob/main/LICENSE.md",
+      "preview": "previews/Ad-Infinitum-Press-MOSS-Image.webp",
+      "media": [
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Ad-Infinitum-Press-MOSS-Image/resolve/main/media/01.jpeg",
+          "kind": "image",
+          "prompt": "an elegant woman in a long white gown raises a glass of softly glowing green water, a faint green glow on her face and hands, full figure, eye level. The only words on the page are the headline \"RADIUM WATER\" at the top, in bold green period display capitals with a thin black outline, and the line \"Drink the Glow of Perfect Health\" in black lettering on a cream panel at the bottom"
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Ad-Infinitum-Press-MOSS-Image/resolve/main/media/02.jpeg",
+          "kind": "image",
+          "prompt": "a pale woman in a high-collared lavender dress holds a small tin of wafers against her cheek, half figure, eye level. The only words on the page are the headline \"ARSENIC COMPLEXION WAFERS\" at the top, in bold purple period display capitals, and the line \"For a Lovely Pale Glow\" in black lettering on a cream panel at the bottom"
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Ad-Infinitum-Press-MOSS-Image/resolve/main/media/03.jpeg",
+          "kind": "image",
+          "prompt": "a woman in a long red coat and a feathered hat lifts a steaming cup with both hands while a black cat rubs against her skirt, half figure, eye level. The only words on the page are the headline \"MIDNIGHT COCOA\" at the top, in bold black period display capitals, and the line \"Warms the Whole House\" in red lettering on a cream panel at the bottom"
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Ad-Infinitum-Press-MOSS-Image/resolve/main/media/04.jpeg",
+          "kind": "image",
+          "prompt": "a round jolly man in a striped waistcoat raises a small brown bottle toward a rising sun with radiating rays over a calm sea, full figure, low angle. The only words on the page are the headline \"THINKING TONIC\" at the top, in bold red period display capitals with a thin dark blue outline, the line \"One Drop. Every Answer\" in dark blue lettering on a pale panel at the bottom, and \"CIRCA 2041\" on a small round red rubber stamp in the bottom right corner"
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Ad-Infinitum-Press-MOSS-Image/resolve/main/media/05.jpeg",
+          "kind": "image",
+          "prompt": "a woman in a long dust coat and a veiled hat sits behind the steering wheel of an open red automobile, both hands on the wheel, the automobile seen from the side on a coastal road, her scarf streaming behind her, full view. At the top, a bold headline in red period display capitals with a thin black outline, reading exactly \"THE OPEN ROAD\". In a pale panel at the bottom, black lettering reading exactly \"Motor Spirit for Every Journey\""
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Ad-Infinitum-Press-MOSS-Image/resolve/main/media/06.jpeg",
+          "kind": "image",
+          "prompt": "a steam locomotive crosses a stone viaduct over a green valley at dawn, smoke trailing behind it, wide view. At the top, a bold headline in cream period display capitals on the sky, reading exactly \"BY RAIL TO THE VALLEY\". In a dark green panel at the bottom, cream lettering reading exactly \"Express Service Daily\""
+        }
+      ]
+    },
+    {
       "name": "Sint Angle",
       "title": "Sint Angle · Move the Camera in One Image, FLUX.3 Klein Edit LoRA",
       "section": "Edit one image",
