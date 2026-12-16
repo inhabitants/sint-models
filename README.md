@@ -140,6 +140,16 @@ the vintage ad page merged into MOSS Image, no LoRA to load (checkpoint)<br>
 <sub><a href="https://civitai.com/models/3046306">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Ad-Infinitum-Press-MOSS-Image">Hugging Face</a></sub>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://huggingface.co/Sapiensinteticos/Krea-2-Stormkeep-LoRA"><img src="previews/Krea-2-Stormkeep-LoRA.webp" width="400" alt="Krea 2 Stormkeep: epic romantic oil painting"></a><br>
+<b><a href="https://huggingface.co/Sapiensinteticos/Krea-2-Stormkeep-LoRA">Krea 2 Stormkeep</a></b><br>
+epic romantic oil painting<br>
+<sub>Trigger <code>epcoilsint</code> · Runs on Krea 2</sub><br>
+<sub><a href="https://civitai.com/models/3058766">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Krea-2-Stormkeep-LoRA">Hugging Face</a></sub>
+</td>
+<td width="50%"></td>
+</tr>
 </table>
 
 ## Edit one image

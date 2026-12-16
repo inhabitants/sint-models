@@ -915,6 +915,69 @@
       ]
     },
     {
+      "name": "Krea 2 Stormkeep",
+      "title": "Krea 2 Stormkeep · Epic Romantic Oil Painting (Turner, Bierstadt, Aivazovsky)",
+      "section": "Illustration and painting",
+      "section_pt": "Ilustração e pintura",
+      "summary": "epic romantic oil painting",
+      "summary_pt": "pintura a óleo romântica e épica",
+      "kind": "lora",
+      "triggers": [
+        "epcoilsint"
+      ],
+      "runs_on": [
+        "Krea 2"
+      ],
+      "files": [
+        {
+          "file": "krea-2-stormkeep_krea-1-0.safetensors",
+          "runs_on": "Krea 2",
+          "version": "Krea 1.0",
+          "mb": 218,
+          "sha256": "e239d4f6767cf50424d97b8de054e7f2fd5f7fb1394bbacd2f58058ddeda435b"
+        }
+      ],
+      "links": {
+        "huggingface": "https://huggingface.co/Sapiensinteticos/Krea-2-Stormkeep-LoRA",
+        "civitai": "https://civitai.com/models/3058766",
+        "modelscope": null
+      },
+      "license": "https://huggingface.co/Sapiensinteticos/Krea-2-Stormkeep-LoRA/blob/main/LICENSE.md",
+      "preview": "previews/Krea-2-Stormkeep-LoRA.webp",
+      "media": [
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Stormkeep-LoRA/resolve/main/media/01.jpeg",
+          "kind": "image",
+          "prompt": "epcoilsint, a medieval stone keep on top of a lone sea stack, signal fires on the battlements, a fleet of siege ships broken in the waves below."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Stormkeep-LoRA/resolve/main/media/02.jpeg",
+          "kind": "image",
+          "prompt": "epcoilsint, a huge dragon coiled around the top of a burning tower, wings half open, a city in flames far below."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Stormkeep-LoRA/resolve/main/media/03.jpeg",
+          "kind": "image",
+          "prompt": "epcoilsint, a towering stone lighthouse on a wave-battered rock, its lamp blazing, a ship fighting the swell beneath it."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Stormkeep-LoRA/resolve/main/media/04.jpeg",
+          "kind": "image",
+          "prompt": "epcoilsint, a galleon climbing a towering wave, stern lanterns lit, a second ship going down behind it."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Stormkeep-LoRA/resolve/main/media/05.jpeg",
+          "kind": "image",
+          "prompt": "epcoilsint, a samurai in lacquered armour seen from behind on a cliff, a burning castle on a rock in the sea before him."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Stormkeep-LoRA/resolve/main/media/06.jpeg",
+          "kind": "image",
+          "prompt": "epcoilsint, a wizard's tower on a sea cliff struck by lightning, ravens circling, a village burning on the shore below."
+        }
+      ]
+    },
+    {
       "name": "Sint Angle",
       "title": "Sint Angle · Move the Camera in One Image, FLUX.3 Klein Edit LoRA",
       "section": "Edit one image",
