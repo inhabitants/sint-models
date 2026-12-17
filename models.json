@@ -634,6 +634,80 @@
       ]
     },
     {
+      "name": "Opsint",
+      "title": "Opsint · Anime Opening, Multi-Shot Cuts for MiniMax H3",
+      "section": "Video on MiniMax H3",
+      "section_pt": "Vídeo no MiniMax H3",
+      "summary": "an anime opening, one world per shot and hard cuts between them",
+      "summary_pt": null,
+      "kind": "lora",
+      "triggers": [
+        "opsint"
+      ],
+      "runs_on": [
+        "MiniMax H3"
+      ],
+      "files": [
+        {
+          "file": "opsint-anime-opening-h3_h3-v1-1.safetensors",
+          "runs_on": "MiniMax H3",
+          "version": "H3 V1.1",
+          "mb": 591,
+          "sha256": "33b44da7bae40f0d252701defa918bbf0e8e21905c4fc78b48d056df14d0cbe0"
+        },
+        {
+          "file": "opsint-h3-v1-1-triprism-workflow.zip",
+          "runs_on": "MiniMax H3",
+          "version": "H3 V1.1, workflow",
+          "mb": 1,
+          "sha256": "f02ccfe3c2279873cf01f17d544b786e3f5ade48703dbb8bb66cf98a39e40b9f"
+        },
+        {
+          "file": "opsint-anime-opening-h3_h3-v1.safetensors",
+          "runs_on": "MiniMax H3",
+          "version": "H3 V1",
+          "mb": 591,
+          "sha256": "57723acbc620de8d5daa9793879c1cf5eb9ef1f680aa8b34ac666e37404a60ea"
+        },
+        {
+          "file": "opsint-h3-anime-opening-workflow.zip",
+          "runs_on": "MiniMax H3",
+          "version": "H3 V1, workflow",
+          "mb": 1,
+          "sha256": "65cc8c25d65b79feea1971e8d235157b7d1de36417d2cad118b41bd871ffabf7"
+        }
+      ],
+      "links": {
+        "huggingface": "https://huggingface.co/Sapiensinteticos/Opsint-Anime-Opening-H3-LoRA",
+        "civitai": "https://civitai.com/models/3076170",
+        "modelscope": null
+      },
+      "license": "https://huggingface.co/Sapiensinteticos/Opsint-Anime-Opening-H3-LoRA/blob/main/LICENSE",
+      "preview": "previews/Opsint-Anime-Opening-H3-LoRA.webp",
+      "media": [
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Opsint-Anime-Opening-H3-LoRA/resolve/main/media/01.mp4",
+          "kind": "video",
+          "prompt": "TriPRISM-TurboFusion with Opsint V1.1, reference-to-video from one still. At the edit: shots nudged onto the beat, the song and the title on top, 2K with RelayVSR x2. subject_definitions: <Subject 1> is the woman in <Picture 1>: Tsubaki, a gorgeous woman with long black hair tied up with a red ribbon, dark brown eyes with clear pupils, a red camellia tattoo on her left shoulder, a slim, toned body, in a dark red kimono jacket over a white kimono, drawn in 2D anime cel style, the same face in every shot. <Picture 1> only shows who she is: the video never opens on that frame and never repeats it. summary: [reference generation] A 15-second vertical anime opening in eight hard-cut shots, every shot composed for a tall portrait frame and framed tight, in a snowy hot-spring town at night: <Subject 1> waits in the snow while white masks gather in the fog and the lanterns go out, her silhouette holds still for the title, and the chorus explodes in red camellia petals. retention_analysis: <Subject 1> (appears in [Shot 1], [Shot 7] and [Shot 8]): fully_preserved - her face, the long black hair with the red ribbon, the dark brown eyes, the red camellia tattoo on her left shoulder and the dark red kimono jacket over the white kimono are retained exactly; her hair stays black in every light. detailed_description: 2D-animated, an opsint opening, soft watercolor backgrounds with thin ink lines, snow white and lantern red, a tall portrait frame, every shot framed tight. [Shot 1] (0.0-3.9s) A close-up of <Subject 1> in the falling snow at night, her face and bare tattooed shoulder filling the tall frame. She holds still while snowflakes settle in her black hair and the red ribbon drifts in the wind, then slowly lifts her dark brown eyes to the lens. The camera holds still. [Shot 2] (3.9-6.0s) Hard cut. A narrow stone stairway climbing straight up through a snowy hot-spring town, steam rising on both sides, red paper lanterns lighting up one by one from the bottom step to the top, no one there. The camera drifts slowly upward. [Shot 3] (6.0-7.0s) Hard cut. A tall bathhouse roof in thick fog, pale white masks faintly appearing one by one in the mist above it. The camera holds still. [Shot 4] (7.0-8.0s) Hard cut. An extreme close-up of a single white mask in the fog, filling the frame, its painted mouth slowly curving into a smile. The camera holds still. [Shot 5] (8.0-8.9s) Hard cut. A close-up of a hanging column of red paper lanterns going out one after another from top to bottom, snow drifting through the last light. The camera holds still. [Shot 6] (8.9-10.0s) Hard cut. An extreme close-up of the lacquered hilt of a short blade with a red cord standing upright in the frame, snow melting on it as a thin line of bright steel slides out of the scabbard. Only the hilt and the scabbard are in this shot. The camera holds still. [Shot 7] (10.0-13.6s) Hard cut. A still shot from behind: the head and shoulders of <Subject 1> as a dark silhouette low in the frame, the red ribbon in her black hair, the snowy street and the dark empty sky filling the upper two thirds of the frame for a title. Nothing moves. [Shot 8] (13.6-15.0s) Hard cut. A close-up of the face of <Subject 1> as a burst of red camellia petals explodes around her, her dark brown eyes wide and fierce, her black hair whipping in the wind, the frame flashing white on the hit. The camera crash-zooms in and stops on her eyes. overall_soundscape: Snow falling, lantern paper crackling, a breath held, then the ring of a drawn blade. non_diegetic_music: Wagakki rock anime opening at 172 bpm, shamisen lead riff, taiko, a powerful female vocal in Japanese singing the verse and the pre-chorus, a held pause, then the chorus exploding at 13.6s."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Opsint-Anime-Opening-H3-LoRA/resolve/main/media/02.mp4",
+          "kind": "video",
+          "prompt": "Open-H3-Regenerate-2K pass after the takes (sigma 0.7, 3 steps), from 1344x768 to 2560x1440, in pieces cut on the shot changes. First half, 0:00 to 0:15, seed 42: integrated_multimodal_description: [Shot 1] 2D-animated, an opsint opening, thin scratchy ink line, flat muted cel shading, a desaturated olive palette under sodium lamps. A close-up of No 19, a gorgeous woman with a glossy black bob falling over one eye, a bright yellow eye, red-painted fingertips, an olive trench coat over a black turtleneck, black knee-high boots, in an aisle of a parts warehouse on the night shift, tall pallet racks on both sides. She gives the camera a sly smile, her yellow eye fixed on the lens. [Shot 2] At 00:02.608, the camera cuts to a full-body shot of No 19 in the middle of the aisle, wide stance, one hand on her hip, the racks receding behind her. [Shot 3] At 00:05.216, the camera cuts to a close-up of her red fingertip pressing onto a white packing list and lifting, leaving a red fingerprint. [Shot 4] At 00:07.824, the camera cuts to a low-angle medium shot of No 19 pointing one finger straight at the lens. [Shot 5] At 00:09.127, the camera cuts to a high-angle wide shot: she crouches low in the aisle, looking straight up. [Shot 6] At 00:10.431, the camera cuts to a close-up of her fingers making a V beside her cheek, a teasing wink. [Shot 7] At 00:11.735, the camera cuts to a still wide shot down the whole aisle: she stands motionless and small at the far end while the sodium lamps go out row by row, dark empty space above her for a title. [Shot 8] At 00:13.039, the camera cuts to a low-angle full-body shot: she throws both arms out into a giant X as every lamp in the warehouse slams back on, the camera pushing in fast. overall_soundscape: Sodium lamps buzzing, boots on concrete, a scanner beep, the lights slamming back on. non_diegetic_music: J-pop idol rock anime opening at 184 bpm, bright distorted guitars, a light high female duet in Japanese, a bridge that builds into a fast drum blast, a dead stop, then the final chorus crashing in a key change higher at 00:13.039. Second half, 0:15 to 0:30, seed 42: integrated_multimodal_description: [Shot 1] 2D-animated, an opsint opening, thin scratchy ink line, flat muted cel shading, a desaturated olive palette under sodium lamps. A close-up of No 19, a gorgeous woman with a glossy black bob falling over one eye, a bright yellow eye, red-painted fingertips, an olive trench coat over a black turtleneck, black knee-high boots, in an aisle of a parts warehouse on the night shift, tall pallet racks on both sides. She bursts into a huge toothy grin and throws horns with both hands beside her face. [Shot 2] At 00:01.868, the camera cuts to a full-body shot of No 19 spinning in the aisle, the trench coat flaring out around her boots. [Shot 3] At 00:03.172, the camera cuts to a close-up of her puffed cheeks and crossed eyes, red fingertips pulling at the corners of her grin. [Shot 4] At 00:04.476, the camera cuts to a wide shot of No 19 jumping high in the aisle, knees tucked, the racks blurred. [Shot 5] At 00:05.780, the camera cuts to a close-up of her knuckles knocking twice on a taped cardboard box. [Shot 6] At 00:07.084, the camera cuts to a medium shot of No 19 leaning back, chin out, a smug grin, a forklift light sweeping past. [Shot 7] At 00:08.388, the camera cuts to a wide shot of the loading dock at dawn, the shutter door rising on pale light. [Shot 8] At 00:10.995, the camera cuts to a medium shot from behind: she stands at the edge of the dock watching a refrigerated truck pull away, the trench coat moving in the wind. [Shot 9] At 00:13.603, the camera cuts to a close-up of No 19 pressing one red fingertip to her lips, then lifting her yellow eye to the camera. overall_soundscape: Boots on concrete, a forklift horn, the shutter door rattling up, wind on the dock. non_diegetic_music: J-pop idol rock anime opening at 184 bpm, the final chorus a key change higher, bright distorted guitars and fast drums, a light high female duet in Japanese with call and response, then the outro riff at 00:08.388."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Opsint-Anime-Opening-H3-LoRA/resolve/main/media/03.mp4",
+          "kind": "video",
+          "prompt": "TriPRISM-TurboFusion with Opsint V1.1, reference-to-video from one still. At the edit: shots nudged onto the beat, the song and the title on top, 2K with RelayVSR x2. subject_definitions: <Subject 1> is the woman in <Picture 1>: Okami, a gorgeous wolf-spirit woman with short white hair falling over one eye, a golden yellow eye, a crest of long black feathers on her head, pale skin with faint freckles, a ragged red kimono with black patterns, drawn in 2D anime ink style, the same face in every shot. <Picture 1> only shows who she is: the video never opens on that frame and never repeats it. summary: [reference generation] A 15-second vertical anime opening in ten hard-cut shots, every shot composed for a tall portrait frame and framed tight, the chorus of a mountain epic at dawn: <Subject 1> grins into the wind, the camera flies over roofs and through red torii gates, crows burst out of the bamboo, and the huge sun rises behind her. retention_analysis: <Subject 1> (appears in [Shot 1], [Shot 3], [Shot 7] and [Shot 9]): fully_preserved - her face, the short white hair over one eye, the golden yellow eye, the crest of black feathers, the faint freckles and the ragged red kimono with black patterns are retained exactly; her hair stays white in every light. detailed_description: 2D-animated, an opsint opening, Japanese ink and watercolour with thin brush lines, lacquer red, bone white, mist blue and dawn gold, a tall portrait frame, every shot framed tight. [Shot 1] (0.0-1.7s) A close-up of <Subject 1> at the misty edge of a mountain village at dawn, her face and feather crest filling the tall frame. Her lips curl into a fierce closed grin, the wind lifting her white hair and black feathers. The camera holds still. [Shot 2] (1.7-3.1s) Hard cut. Steep tiled village rooftops at dawn passing just under the lens, mist tearing by, no one there. The camera flies forward low over the tiles. [Shot 3] (3.1-4.5s) Hard cut. A tight side close-up of the face of <Subject 1> in profile, head and shoulders, pale mist streaking behind her, the collar of the red kimono snapping in the wind. The camera holds on her face. [Shot 4] (4.5-5.9s) Hard cut. A close-up of rainwater falling in a bright line from the corner of a tiled roof, droplets hanging in the gold light. The camera holds still. [Shot 5] (5.9-7.3s) Hard cut. A long stairway climbing straight up through a tunnel of tall red torii gates, gold light flickering between the pillars, no one there. The camera flies forward through the gates. [Shot 6] (7.3-8.7s) Hard cut. Black crows rising one after another between tall bamboo trunks, the light breaking through the leaves above. The camera tilts up with the crows. [Shot 7] (8.7-10.1s) Hard cut. An extreme close-up of the golden yellow eye of <Subject 1>, strands of white hair crossing it, fierce and calm. The camera holds still. [Shot 8] (10.1-11.5s) Hard cut. Tall grass on a mountain ridge bending in the wind toward the rising sun, gold light pouring over the crest, no one there. The camera rushes forward up the slope. [Shot 9] (11.5-12.9s) Hard cut. A low shot from behind: the head and shoulders of <Subject 1> low in the frame with the huge sun rising above her, the black feather crest and her white hair moving in the wind. The camera holds still. [Shot 10] (12.9-15.0s) Hard cut. A tall view of a mountain valley lit gold, the small village far below, mist lying in the valley and the wide pale sky filling the upper half of the frame. The camera pulls back slowly. overall_soundscape: Wind over the rooftops, crows taking off, bamboo creaking. non_diegetic_music: Epic orchestral anime opening at 172 bpm, thunderous taiko ensemble, fast shamisen riffs, driving staccato strings and brass stabs, a fierce powerful female lead vocal and a chanting choir in Japanese, the chorus in full swing."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Opsint-Anime-Opening-H3-LoRA/resolve/main/media/04.mp4",
+          "kind": "video",
+          "prompt": "TriPRISM-TurboFusion with Opsint V1.1, reference-to-video from one still, picture and sound in one run. 2K with RelayVSR x2. subject_definitions: <Subject 1> is the man in <Picture 1>: Kenta, a handsome adult courier in his twenties with spiky green hair, round dark goggles, a patched brown leather jacket over a yellow t-shirt, drawn in bold flat 2D cel style with thick black outlines, the same face in every shot. <Picture 1> only shows who he is: the video never opens on that frame and never repeats it. summary: [reference generation] A 15-second bright daytime anime opening in eight hard-cut shots over a floating market in the sky: <Subject 1> races his rusty hoverbike between the stalls, parcels fly, the frame holds still for the title, and the chorus bursts into a sky full of paper kites. retention_analysis: <Subject 1> (appears in [Shot 1], [Shot 2], [Shot 7] and [Shot 8]): fully_preserved - his face, the spiky green hair, the round dark goggles and the patched brown leather jacket over the yellow t-shirt are retained exactly; his hair stays green in every light. detailed_description: 2D-animated, an opsint opening, bold flat colors with thick black outlines, high-key noon light, sky blue, lemon yellow and coral. [Shot 1] (0.0-3.9s) A close-up of <Subject 1> under the bright noon sun, the camera locked, the wind tugging his green hair, then he pulls the goggles down over his eyes and grins. [Shot 2] (3.9-6.0s) Hard cut. A long wide shot from behind: <Subject 1>, small in the frame, rides the hoverbike down a long street of floating market stalls, bunting and awnings snapping in the wind. [Shot 3] (6.0-7.0s) Hard cut. A wide shot of floating islands and market barges drifting under a clear blue sky, little cloud shadows sliding across them. [Shot 4] (7.0-8.0s) Hard cut. A close-up of a merchant's stall: a pyramid of bright oranges topples and rolls off the counter. [Shot 5] (8.0-8.9s) Hard cut. A row of colorful paper lanterns and flags whipping past the camera one after another. [Shot 6] (8.9-10.0s) Hard cut. A close-up of a brown paper parcel tied with red string, spinning in mid-air against the blue sky. Only the parcel and the sky are in this shot. [Shot 7] (10.0-13.6s) Hard cut. A still wide shot: <Subject 1> stands on the edge of a floating dock beside his parked hoverbike, the whole frame holding still with empty blue sky above him for a title. [Shot 8] (13.6-15.0s) Hard cut. <Subject 1> leaps off the dock as hundreds of paper kites burst up around him and the camera crash-zooms on his grin. overall_soundscape: Hoverbike engine whine, market chatter, wind rushing past, a parcel thump. non_diegetic_music: Upbeat J-rock anime opening at 168 bpm, bright electric guitar riff, punchy drums, an energetic male vocal in Japanese, the chorus bursting at 13.6s."
+        }
+      ]
+    },
+    {
       "name": "Krea 2 Ad Infinitum",
       "title": "Krea 2 Ad Infinitum · Vintage Ad Illustration LoRA (also MOSS Image)",
       "section": "Illustration and painting",
@@ -745,7 +819,7 @@
       "links": {
         "huggingface": "https://huggingface.co/Sapiensinteticos/Krea-2-Golden-Age-Fairy-Tale-LoRA",
         "civitai": "https://civitai.com/models/3061044",
-        "modelscope": null
+        "modelscope": "https://www.modelscope.ai/models/borderless/Krea-2-Golden-Age-Fairy-Tale-LoRA"
       },
       "license": "https://huggingface.co/Sapiensinteticos/Krea-2-Golden-Age-Fairy-Tale-LoRA/blob/main/LICENSE.md",
       "preview": "previews/Krea-2-Golden-Age-Fairy-Tale-LoRA.webp",

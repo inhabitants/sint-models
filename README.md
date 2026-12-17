@@ -101,7 +101,13 @@ a black kitten with bat wings<br>
 <sub>Trigger <code>b4tk1n</code> · Runs on MiniMax H3</sub><br>
 <sub><a href="https://civitai.com/models/3040516">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Batkin-H3-LoRA">Hugging Face</a></sub>
 </td>
-<td width="50%"></td>
+<td width="50%" valign="top">
+<a href="https://huggingface.co/Sapiensinteticos/Opsint-Anime-Opening-H3-LoRA"><img src="previews/Opsint-Anime-Opening-H3-LoRA.webp" width="400" alt="Opsint: an anime opening, one world per shot and hard cuts between them"></a><br>
+<b><a href="https://huggingface.co/Sapiensinteticos/Opsint-Anime-Opening-H3-LoRA">Opsint</a></b><br>
+an anime opening, one world per shot and hard cuts between them<br>
+<sub>Trigger <code>opsint</code> · Runs on MiniMax H3</sub><br>
+<sub><a href="https://civitai.com/models/3076170">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Opsint-Anime-Opening-H3-LoRA">Hugging Face</a></sub>
+</td>
 </tr>
 </table>
 
@@ -121,7 +127,7 @@ vintage ad illustration, 1885 to 1948<br>
 <b><a href="https://huggingface.co/Sapiensinteticos/Krea-2-Golden-Age-Fairy-Tale-LoRA">Krea 2 Golden Age Fairy Tale</a></b><br>
 ink and watercolor storybook plates<br>
 <sub>Trigger <code>dulacsint</code> · Runs on Krea 2</sub><br>
-<sub><a href="https://civitai.com/models/3061044">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Krea-2-Golden-Age-Fairy-Tale-LoRA">Hugging Face</a></sub>
+<sub><a href="https://civitai.com/models/3061044">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Krea-2-Golden-Age-Fairy-Tale-LoRA">Hugging Face</a> · <a href="https://www.modelscope.ai/models/borderless/Krea-2-Golden-Age-Fairy-Tale-LoRA">ModelScope</a></sub>
 </td>
 </tr>
 <tr>
