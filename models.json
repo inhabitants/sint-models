@@ -397,7 +397,32 @@
         {
           "url": "https://huggingface.co/Sapiensinteticos/Smart-Glasses-POV-H3-LoRA/resolve/main/media/01.mp4",
           "kind": "video",
+          "prompt": "integrated_multimodal_description: [Shot 1] Live-action in the povsint style, an eye-level view riding a bicycle down a narrow sunny city street with cobblestones, old pastel houses and laundry hanging between balconies. Two hands grip the handlebars at the bottom edge of the frame: light olive skin, a black fabric sports watch on the left wrist, no tattoos, the cuffs of a denim jacket. The right thumb flicks the bell twice, a flock of pigeons bursts up off the street ahead and scatters over the rooftops, and the view looks up to follow them, then back down to the road as the bike rolls on. One continuous shot, no cuts. overall_soundscape: The rattle of tires on cobblestones, two bright rings of the bicycle bell, the flutter of pigeon wings, wind across the microphone, distant street voices. non_diegetic_music: N/A"
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Smart-Glasses-POV-H3-LoRA/resolve/main/media/02.mp4",
+          "kind": "video",
+          "prompt": "integrated_multimodal_description: [Shot 1] Live-action in the povsint style, an eye-level shot inside a cramped old bookstore with wooden shelves packed to the ceiling, warm lamp light. Two hands enter from the bottom edge of the frame: pale skin with freckles, short nails with chipped dark green polish, a woven leather bracelet on the right wrist, no tattoos, the rolled sleeves of a cream wool sweater. The right hand pulls a worn blue clothbound book off a shelf, both hands open it in the middle, and a pressed purple flower slides out from between the pages and falls; the left hand catches it in the air, and the view lowers to look at it lying in the open palm. One continuous shot, no cuts. overall_soundscape: The quiet hush of the bookstore, the creak of the wooden floor, the soft thud of the book leaving the shelf, pages riffling, a bell over the shop door ringing somewhere behind. non_diegetic_music: N/A"
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Smart-Glasses-POV-H3-LoRA/resolve/main/media/03.mp4",
+          "kind": "video",
+          "prompt": "integrated_multimodal_description: [Shot 1] Live-action in the povsint style, an eye-level shot looking down at a gas stove in a small sunny kitchen in the morning. Two hands enter from the bottom edge of the frame: medium brown skin, short clean nails, a thin silver ring on the left middle finger, no tattoos, the sleeves of a white t-shirt. The right hand cracks two eggs one after the other into a black iron pan, where they hiss and spit in hot butter, and the left hand shakes a pinch of salt over them. A grey tabby cat jumps up onto the counter at the edge of the view and stares at the pan; the view turns to the cat, and the left hand gently pushes it back down. One continuous shot, no cuts. overall_soundscape: Eggs sizzling and spitting in butter, the crack of the shells on the pan rim, a radio playing softly in another room, the soft thump of the cat landing on the counter. non_diegetic_music: N/A"
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Smart-Glasses-POV-H3-LoRA/resolve/main/media/04.mp4",
+          "kind": "video",
+          "prompt": "integrated_multimodal_description: [Shot 1] Live-action in the povsint style, an eye-level shot in a dim apartment hallway at night, facing a green front door. Two hands enter from the bottom edge of the frame: light olive skin, a black digital watch on the left wrist, no tattoos, the sleeves of a grey hoodie. The right hand turns a key in the lock and pushes the door open into a warm lit living room, and a big golden retriever bounds up and rears onto its hind legs, front paws coming at the frame; the view jerks back a little, then both hands come up and rub the dog behind the ears as it licks at the fingers. overall_soundscape: Keys jingling, the lock clicking open, the door creaking, the dog whining and huffing with excitement, its tail thumping against the wall. non_diegetic_music: N/A"
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Smart-Glasses-POV-H3-LoRA/resolve/main/media/05.mp4",
+          "kind": "video",
           "prompt": "integrated_multimodal_description: [Shot 1] Live-action in the povsint style, an eye-level shot in a cozy living room at night, a wooden record player on a low cabinet in front of the view, shelves of records behind it lit by a warm lamp. Two hands enter from the bottom edge of the frame: medium olive skin, short clean nails, a chunky silver ring on the right thumb, no tattoos, the sleeves of a burgundy knit sweater. They slide a black vinyl record out of a faded orange sleeve, hold it by the edges, place it on the turntable, and the right hand lifts the tonearm and lowers the needle gently onto the spinning record. The view leans in close to watch the needle drop. One continuous shot, no cuts. overall_soundscape: The soft slide of vinyl leaving the paper sleeve, the click of the turntable starting, the crackle of the needle landing, and a warm old soul song beginning to play. non_diegetic_music: N/A"
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Smart-Glasses-POV-H3-LoRA/resolve/main/media/06.mp4",
+          "kind": "video",
+          "prompt": "integrated_multimodal_description: [Shot 1] Live-action in the povsint style, a first-person view through smart glasses: pushing open a heavy old wooden door into a small Lisbon bakery, then reaching across the marble counter to take a warm pastel de nata the smiling baker offers. When the wearer's hands enter the frame they are bare: clean skin, short clean nails, no tattoos, no rings. One continuous shot, no cuts. overall_soundscape: The natural ambient sound of the scene, close and present, as heard by the wearer. non_diegetic_music: N/A"
         }
       ]
     },
@@ -1179,6 +1204,69 @@
           "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Biofoto-LoRA/resolve/main/media/06.jpeg",
           "kind": "image",
           "prompt": "biofotosint, a frog with skin like a dead brown leaf, a pointed leaf-tip snout and fine vein lines running down its back, sitting in the leaf litter of a rainforest floor, almost invisible among the leaves, low side light, 100mm macro."
+        }
+      ]
+    },
+    {
+      "name": "VOGNE",
+      "title": "VOGNE · Fashion Magazine Covers with Real Text, MOSS Image LoRA",
+      "section": "Photo and film",
+      "section_pt": "Foto e filme",
+      "summary": "fashion magazine covers with real text, on MOSS Image",
+      "summary_pt": "capa de revista de moda com texto de verdade, no MOSS Image",
+      "kind": "lora",
+      "triggers": [
+        "VOGNE"
+      ],
+      "runs_on": [
+        "MOSS Image"
+      ],
+      "files": [
+        {
+          "file": "vogne-magazine-covers-moss_moss-1-0.safetensors",
+          "runs_on": "MOSS Image",
+          "version": "MOSS 1.0",
+          "mb": 138,
+          "sha256": "7459ccb3f785639a280fd984dd2b3527db677d4b892e8d36c5f4051537828f5e"
+        }
+      ],
+      "links": {
+        "huggingface": "https://huggingface.co/Sapiensinteticos/VOGNE-Magazine-Covers-MOSS-LoRA",
+        "civitai": "https://civitai.com/models/3058883",
+        "modelscope": null
+      },
+      "license": "https://huggingface.co/Sapiensinteticos/VOGNE-Magazine-Covers-MOSS-LoRA/blob/main/LICENSE.md",
+      "preview": "previews/VOGNE-Magazine-Covers-MOSS-LoRA.webp",
+      "media": [
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/VOGNE-Magazine-Covers-MOSS-LoRA/resolve/main/media/01.jpeg",
+          "kind": "image",
+          "prompt": "VOGNE, a fashion magazine cover. An empty red evening dress standing upright in front of a gilded dressing-room mirror; the mirror reflects a woman wearing it, but no one stands in the dress. Cover lines: REFLECTIONS / Running late; EVENING WEAR / Fully booked; THE MIRROR / Remembers. Date FEB 2035. Bottom line SEED 5504."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/VOGNE-Magazine-Covers-MOSS-LoRA/resolve/main/media/02.jpeg",
+          "kind": "image",
+          "prompt": "VOGNE, a fashion magazine cover. A fox in a tweed three-piece suit measuring a bolt of cloth with a tape measure, in a cluttered tailor's shop. Ink line illustration with watercolour wash on off-white paper. Cover lines: TWEED / Cunning, mostly; BESPOKE / Fits one fox; THE APPRENTICE / Bites. Date NOV 2031. Bottom line SEED 3150."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/VOGNE-Magazine-Covers-MOSS-LoRA/resolve/main/media/03.jpeg",
+          "kind": "image",
+          "prompt": "VOGNE, a fashion magazine cover. A tall figure made of stacked vintage leather suitcases wearing a camel trench coat and a fedora, standing alone on a foggy train platform. Shot like 35mm editorial film. Cover lines: TRAVEL / Packed himself; RESORT / Nobody arrived; CARRY-ON / Barely. Date AUG 2036. Bottom line SEED 4471."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/VOGNE-Magazine-Covers-MOSS-LoRA/resolve/main/media/04.jpeg",
+          "kind": "image",
+          "prompt": "VOGNE, a fashion magazine cover. An elderly Scottish man with a white beard in a kilt of hand-woven tartan, holding a wooden weaving shuttle, in a stone weaving shed with a loom behind him. Shot like 35mm editorial film. Cover lines: TARTAN / One family, forty colours; THE WEAVER / Never repeats; WOOL / Ask the sheep. Date OCT 2033. Bottom line SEED 1729."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/VOGNE-Magazine-Covers-MOSS-LoRA/resolve/main/media/05.jpeg",
+          "kind": "image",
+          "prompt": "VOGNE, a fashion magazine cover. A Senegalese woman in a sculptural saffron gown standing in a field of dry wheat at golden hour, the hem of her gown unravelling into the wheat stalks. Cover lines: HARVEST / The dress came first; GOLD / Grown, not mined; THE HEM / Still growing. Date SEP 2038. Bottom line SEED 9930."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/VOGNE-Magazine-Covers-MOSS-LoRA/resolve/main/media/06.jpeg",
+          "kind": "image",
+          "prompt": "VOGNE, a fashion magazine cover. A hat shop where dozens of hats fly through the air like a flock of birds around an old milliner who is calmly sewing. Ink line illustration with watercolour wash on off-white paper. Cover lines: MILLINERY / Migrates in spring; THE FLOCK / Felt, mostly; HEADLINES / Literally. Date MAR 2030. Bottom line SEED 7373."
         }
       ]
     }

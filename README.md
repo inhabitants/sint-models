@@ -184,7 +184,13 @@ field photography of wildlife that never existed<br>
 <sub>Trigger <code>biofotosint</code> · Runs on Krea 2</sub><br>
 <sub><a href="https://civitai.com/models/3052652">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Krea-2-Biofoto-LoRA">Hugging Face</a></sub>
 </td>
-<td width="50%"></td>
+<td width="50%" valign="top">
+<a href="https://huggingface.co/Sapiensinteticos/VOGNE-Magazine-Covers-MOSS-LoRA"><img src="previews/VOGNE-Magazine-Covers-MOSS-LoRA.webp" width="400" alt="VOGNE: fashion magazine covers with real text, on MOSS Image"></a><br>
+<b><a href="https://huggingface.co/Sapiensinteticos/VOGNE-Magazine-Covers-MOSS-LoRA">VOGNE</a></b><br>
+fashion magazine covers with real text, on MOSS Image<br>
+<sub>Trigger <code>VOGNE</code> · Runs on MOSS Image</sub><br>
+<sub><a href="https://civitai.com/models/3058883">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/VOGNE-Magazine-Covers-MOSS-LoRA">Hugging Face</a></sub>
+</td>
 </tr>
 </table>
 
