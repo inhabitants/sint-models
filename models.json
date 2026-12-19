@@ -915,7 +915,7 @@
       "links": {
         "huggingface": "https://huggingface.co/Sapiensinteticos/Krea-2-Tinta-Bestiary-LoRA",
         "civitai": "https://civitai.com/models/3047205",
-        "modelscope": null
+        "modelscope": "https://www.modelscope.ai/models/borderless/Krea-2-Tinta-Bestiary-LoRA"
       },
       "license": "https://huggingface.co/Sapiensinteticos/Krea-2-Tinta-Bestiary-LoRA/blob/main/LICENSE.md",
       "preview": "previews/Krea-2-Tinta-Bestiary-LoRA.webp",
@@ -1073,6 +1073,69 @@
           "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Stormkeep-LoRA/resolve/main/media/06.jpeg",
           "kind": "image",
           "prompt": "epcoilsint, a wizard's tower on a sea cliff struck by lightning, ravens circling, a village burning on the shore below."
+        }
+      ]
+    },
+    {
+      "name": "Krea 2 Black Peacock",
+      "title": "Krea 2 Black Peacock · Art Nouveau Pen and Ink (Beardsley, 1894)",
+      "section": "Illustration and painting",
+      "section_pt": "Ilustração e pintura",
+      "summary": "Art Nouveau pen and ink, after Beardsley",
+      "summary_pt": "Art Nouveau em bico de pena, na linha do Beardsley",
+      "kind": "lora",
+      "triggers": [
+        "beardsleysint"
+      ],
+      "runs_on": [
+        "Krea 2"
+      ],
+      "files": [
+        {
+          "file": "krea-2-black-peacock_krea-1-0.safetensors",
+          "runs_on": "Krea 2",
+          "version": "Krea 1.0",
+          "mb": 218,
+          "sha256": "1f767cf68fe83fa5dd2be52721d399c8756518986322b070884d03b22617a0de"
+        }
+      ],
+      "links": {
+        "huggingface": "https://huggingface.co/Sapiensinteticos/Krea-2-Black-Peacock-LoRA",
+        "civitai": "https://civitai.com/models/3062504",
+        "modelscope": null
+      },
+      "license": "https://huggingface.co/Sapiensinteticos/Krea-2-Black-Peacock-LoRA/blob/main/LICENSE.md",
+      "preview": "previews/Krea-2-Black-Peacock-LoRA.webp",
+      "media": [
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Black-Peacock-LoRA/resolve/main/media/01.jpeg",
+          "kind": "image",
+          "prompt": "beardsleysint, a woman in a long gown with a sweeping train stands in a walled garden beside a peacock with its tail spread, a fountain behind her, full figure."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Black-Peacock-LoRA/resolve/main/media/02.jpeg",
+          "kind": "image",
+          "prompt": "beardsleysint, a woman astride a motorcycle, her long coat flowing behind her, white doves rising around her, a cigarette between her lips, gold boots, full figure, low angle."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Black-Peacock-LoRA/resolve/main/media/03.jpeg",
+          "kind": "image",
+          "prompt": "beardsleysint, a woman in a huge feathered hat reads a small book in a high-backed chair beside a tall candlestick, a black cat asleep at her feet, medium shot."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Black-Peacock-LoRA/resolve/main/media/04.jpeg",
+          "kind": "image",
+          "prompt": "beardsleysint, a queen with a crown of hearts holds a live flamingo like a croquet mallet, a hedgehog curled at her feet, playing-card guards in a row behind her, full figure."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Black-Peacock-LoRA/resolve/main/media/05.jpeg",
+          "kind": "image",
+          "prompt": "beardsleysint, a knight in plain armour kneels before a lady in a long gown in a garden of climbing roses, she holds a lily over his bowed head, full figure."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Black-Peacock-LoRA/resolve/main/media/06.jpeg",
+          "kind": "image",
+          "prompt": "beardsleysint, a masked lady with a fan and a bowing harlequin at a candlelit masquerade ball, curtains and a candelabra behind them, medium shot."
         }
       ]
     },

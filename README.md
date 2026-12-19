@@ -136,7 +136,7 @@ ink and watercolor storybook plates<br>
 <b><a href="https://huggingface.co/Sapiensinteticos/Krea-2-Tinta-Bestiary-LoRA">Krea 2 Tinta Bestiary</a></b><br>
 everyday objects that walk, in ink<br>
 <sub>Trigger <code>tintasint</code> · Runs on Krea 2 and MOSS Image</sub><br>
-<sub><a href="https://civitai.com/models/3047205">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Krea-2-Tinta-Bestiary-LoRA">Hugging Face</a></sub>
+<sub><a href="https://civitai.com/models/3047205">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Krea-2-Tinta-Bestiary-LoRA">Hugging Face</a> · <a href="https://www.modelscope.ai/models/borderless/Krea-2-Tinta-Bestiary-LoRA">ModelScope</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://huggingface.co/Sapiensinteticos/Ad-Infinitum-Press-MOSS-Image"><img src="previews/Ad-Infinitum-Press-MOSS-Image.webp" width="400" alt="MOSS Ad Infinitum Press: the vintage ad page merged into MOSS Image, no LoRA to load (checkpoint)"></a><br>
@@ -154,7 +154,13 @@ epic romantic oil painting<br>
 <sub>Trigger <code>epcoilsint</code> · Runs on Krea 2</sub><br>
 <sub><a href="https://civitai.com/models/3058766">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Krea-2-Stormkeep-LoRA">Hugging Face</a></sub>
 </td>
-<td width="50%"></td>
+<td width="50%" valign="top">
+<a href="https://huggingface.co/Sapiensinteticos/Krea-2-Black-Peacock-LoRA"><img src="previews/Krea-2-Black-Peacock-LoRA.webp" width="400" alt="Krea 2 Black Peacock: Art Nouveau pen and ink, after Beardsley"></a><br>
+<b><a href="https://huggingface.co/Sapiensinteticos/Krea-2-Black-Peacock-LoRA">Krea 2 Black Peacock</a></b><br>
+Art Nouveau pen and ink, after Beardsley<br>
+<sub>Trigger <code>beardsleysint</code> · Runs on Krea 2</sub><br>
+<sub><a href="https://civitai.com/models/3062504">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Krea-2-Black-Peacock-LoRA">Hugging Face</a></sub>
+</td>
 </tr>
 </table>
 
