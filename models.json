@@ -626,7 +626,7 @@
       "links": {
         "huggingface": "https://huggingface.co/Sapiensinteticos/Batkin-H3-LoRA",
         "civitai": "https://civitai.com/models/3040516",
-        "modelscope": null
+        "modelscope": "https://www.modelscope.ai/models/borderless/Batkin-H3-LoRA"
       },
       "license": "https://huggingface.co/Sapiensinteticos/Batkin-H3-LoRA/blob/main/LICENSE",
       "preview": "previews/Batkin-H3-LoRA.webp",
@@ -1136,6 +1136,69 @@
           "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Black-Peacock-LoRA/resolve/main/media/06.jpeg",
           "kind": "image",
           "prompt": "beardsleysint, a masked lady with a fan and a bowing harlequin at a candlelit masquerade ball, curtains and a candelabra behind them, medium shot."
+        }
+      ]
+    },
+    {
+      "name": "Krea 2 Ever After Inc",
+      "title": "Krea 2 Ever After Inc · Fairy Tale Storybook Meets Modern Tech",
+      "section": "Illustration and painting",
+      "section_pt": "Ilustração e pintura",
+      "summary": "fairy tale plates where the magic is tech",
+      "summary_pt": "pranchas de conto de fadas em que a mágica é tecnologia",
+      "kind": "lora",
+      "triggers": [
+        "eaincsint"
+      ],
+      "runs_on": [
+        "Krea 2"
+      ],
+      "files": [
+        {
+          "file": "krea-2-ever-after-inc_v1-0.safetensors",
+          "runs_on": "Krea 2",
+          "version": "v1.0",
+          "mb": 218,
+          "sha256": "db96b763b35bc720573a8ad9c4af4f91d76f90cf76f346df55faa135616edde1"
+        }
+      ],
+      "links": {
+        "huggingface": "https://huggingface.co/Sapiensinteticos/Krea-2-Ever-After-Inc-LoRA",
+        "civitai": "https://civitai.com/models/3040114",
+        "modelscope": null
+      },
+      "license": "https://huggingface.co/Sapiensinteticos/Krea-2-Ever-After-Inc-LoRA/blob/main/LICENSE.md",
+      "preview": "previews/Krea-2-Ever-After-Inc-LoRA.webp",
+      "media": [
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Ever-After-Inc-LoRA/resolve/main/media/01.jpeg",
+          "kind": "image",
+          "prompt": "eaincsint, at night a young prince in a red cloak climbs the side of a tall stone tower, gripping a thick braided white cable that hangs from the only window, a glowing USB-C plug swings at the end of the cable below his boots, a young woman with long golden hair leans out of the window above him, low angle, the prince fills most of the frame."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Ever-After-Inc-LoRA/resolve/main/media/02.jpeg",
+          "kind": "image",
+          "prompt": "eaincsint, a sleeping princess lies on a bed overgrown with thorny briar roses in a dusty tower room, a young prince in a dark cloak leans over her, above the bed hangs a glowing computer loading spinner, a ring of twelve short rounded bars that fade from bright white to dim grey around the circle, medium shot."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Ever-After-Inc-LoRA/resolve/main/media/03.jpeg",
+          "kind": "image",
+          "prompt": "eaincsint, at midnight on a wide palace staircase a young woman in a ball gown that is turning back into grey rags from the hem up runs down the steps and looks back over her shoulder, on the step behind her lies a glowing smartphone left behind instead of a glass slipper, its screen shows a padlock, a tall clock above the stairs shows twelve, medium shot."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Ever-After-Inc-LoRA/resolve/main/media/04.jpeg",
+          "kind": "image",
+          "prompt": "eaincsint, by an old stone well in a palace garden a young princess in a long gown kneels and holds up a glowing smartphone, the crowned frog logo of Ever After Inc. is printed on the back of the phone facing us, a small green frog sits on the rim of the well and stares at the phone, medium shot, eye level."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Ever-After-Inc-LoRA/resolve/main/media/05.jpeg",
+          "kind": "image",
+          "prompt": "eaincsint, by an old stone well in a palace garden a young princess in a long gown kneels and holds up a glowing smartphone, the crowned frog logo of Ever After Inc. is printed on the back of the phone facing us, a small green frog sits on the rim of the well and stares at the phone, medium shot, eye level."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Ever-After-Inc-LoRA/resolve/main/media/06.jpeg",
+          "kind": "image",
+          "prompt": "eaincsint, a lanky piper in a ragged red and dark brown cloak and a feathered hat walks down a narrow cobblestone street playing a long pipe, a small metal box at his belt shows a glowing counter that reads \"130\", a river of rats pours out of every doorway and follows at his heels, low angle, the piper fills most of the frame."
         }
       ]
     },

@@ -99,7 +99,7 @@ a 360° turntable from one image (workflow)<br>
 <b><a href="https://huggingface.co/Sapiensinteticos/Batkin-H3-LoRA">Batkin</a></b><br>
 a black kitten with bat wings<br>
 <sub>Trigger <code>b4tk1n</code> · Runs on MiniMax H3</sub><br>
-<sub><a href="https://civitai.com/models/3040516">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Batkin-H3-LoRA">Hugging Face</a></sub>
+<sub><a href="https://civitai.com/models/3040516">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Batkin-H3-LoRA">Hugging Face</a> · <a href="https://www.modelscope.ai/models/borderless/Batkin-H3-LoRA">ModelScope</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://huggingface.co/Sapiensinteticos/Opsint-Anime-Opening-H3-LoRA"><img src="previews/Opsint-Anime-Opening-H3-LoRA.webp" width="400" alt="Opsint: an anime opening, one world per shot and hard cuts between them"></a><br>
@@ -161,6 +161,16 @@ Art Nouveau pen and ink, after Beardsley<br>
 <sub>Trigger <code>beardsleysint</code> · Runs on Krea 2</sub><br>
 <sub><a href="https://civitai.com/models/3062504">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Krea-2-Black-Peacock-LoRA">Hugging Face</a></sub>
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://huggingface.co/Sapiensinteticos/Krea-2-Ever-After-Inc-LoRA"><img src="previews/Krea-2-Ever-After-Inc-LoRA.webp" width="400" alt="Krea 2 Ever After Inc: fairy tale plates where the magic is tech"></a><br>
+<b><a href="https://huggingface.co/Sapiensinteticos/Krea-2-Ever-After-Inc-LoRA">Krea 2 Ever After Inc</a></b><br>
+fairy tale plates where the magic is tech<br>
+<sub>Trigger <code>eaincsint</code> · Runs on Krea 2</sub><br>
+<sub><a href="https://civitai.com/models/3040114">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Krea-2-Ever-After-Inc-LoRA">Hugging Face</a></sub>
+</td>
+<td width="50%"></td>
 </tr>
 </table>
 
