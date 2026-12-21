@@ -170,7 +170,13 @@ fairy tale plates where the magic is tech<br>
 <sub>Trigger <code>eaincsint</code> · Runs on Krea 2</sub><br>
 <sub><a href="https://civitai.com/models/3040114">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Krea-2-Ever-After-Inc-LoRA">Hugging Face</a></sub>
 </td>
-<td width="50%"></td>
+<td width="50%" valign="top">
+<a href="https://huggingface.co/Sapiensinteticos/Krea-2-Garden-Bestiary-LoRA"><img src="previews/Krea-2-Garden-Bestiary-LoRA.webp" width="400" alt="Krea 2 Garden Bestiary: creatures from Bosch's Garden of Earthly Delights"></a><br>
+<b><a href="https://huggingface.co/Sapiensinteticos/Krea-2-Garden-Bestiary-LoRA">Krea 2 Garden Bestiary</a></b><br>
+creatures from Bosch's Garden of Earthly Delights<br>
+<sub>Trigger <code>jardimsint</code> · Runs on Krea 2</sub><br>
+<sub><a href="https://civitai.com/models/3070699">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Krea-2-Garden-Bestiary-LoRA">Hugging Face</a></sub>
+</td>
 </tr>
 </table>
 

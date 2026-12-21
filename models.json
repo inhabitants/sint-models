@@ -1203,6 +1203,69 @@
       ]
     },
     {
+      "name": "Krea 2 Garden Bestiary",
+      "title": "Krea 2 Garden Bestiary · Hieronymus Bosch Creatures",
+      "section": "Illustration and painting",
+      "section_pt": "Ilustração e pintura",
+      "summary": "creatures from Bosch's Garden of Earthly Delights",
+      "summary_pt": "criaturas do Jardim das Delícias do Bosch",
+      "kind": "lora",
+      "triggers": [
+        "jardimsint"
+      ],
+      "runs_on": [
+        "Krea 2"
+      ],
+      "files": [
+        {
+          "file": "krea-2-garden-bestiary_krea-1-0.safetensors",
+          "runs_on": "Krea 2",
+          "version": "Krea 1.0",
+          "mb": 218,
+          "sha256": "8d0f8a73b933ef30da19c3e870bc23af7a950c9dda3ea5bb0510938bf0cfe0d5"
+        }
+      ],
+      "links": {
+        "huggingface": "https://huggingface.co/Sapiensinteticos/Krea-2-Garden-Bestiary-LoRA",
+        "civitai": "https://civitai.com/models/3070699",
+        "modelscope": null
+      },
+      "license": "https://huggingface.co/Sapiensinteticos/Krea-2-Garden-Bestiary-LoRA/blob/main/LICENSE.md",
+      "preview": "previews/Krea-2-Garden-Bestiary-LoRA.webp",
+      "media": [
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Garden-Bestiary-LoRA/resolve/main/media/01.jpeg",
+          "kind": "image",
+          "prompt": "jardimsint, Bellheron, a bronze church bell walking on two long heron legs, a fish tail curling out from under its rim and a small owl perched on top."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Garden-Bestiary-LoRA/resolve/main/media/02.jpeg",
+          "kind": "image",
+          "prompt": "jardimsint, Mussellady, a giant open mussel shell walking on two long pale legs, a pearl inside it like a glowing eye."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Garden-Bestiary-LoRA/resolve/main/media/03.jpeg",
+          "kind": "image",
+          "prompt": "jardimsint, Strawberry Knight, a giant red strawberry in a knight's helmet, marching on armored legs with a lance, small birds riding on its seeds."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Garden-Bestiary-LoRA/resolve/main/media/04.jpeg",
+          "kind": "image",
+          "prompt": "jardimsint, Snailtower, a giant snail whose shell is a small pink castle with tiny windows, crawling across a meadow with a heron standing on its roof."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Garden-Bestiary-LoRA/resolve/main/media/05.jpeg",
+          "kind": "image",
+          "prompt": "jardimsint, Shellbishop, a hermit crab living in a tall bishop's mitre instead of a shell, waving one big claw over a shallow pool."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Krea-2-Garden-Bestiary-LoRA/resolve/main/media/06.jpeg",
+          "kind": "image",
+          "prompt": "jardimsint, Cherryowl, a round owl made of a cluster of red cherries, two green leaves for ears, perched on a thin dead branch."
+        }
+      ]
+    },
+    {
       "name": "Sint Angle",
       "title": "Sint Angle · Move the Camera in One Image, FLUX.3 Klein Edit LoRA",
       "section": "Edit one image",
