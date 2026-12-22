@@ -1,8 +1,8 @@
-<a href="https://www.sapiensinteticos.com/"><img src="assets/banner.png" alt="Sint.fyi: open models for Krea 2, MiniMax H3, Z-Image Turbo, MOSS Image and FLUX.3 Klein by Sapiens Sintéticos" width="100%"></a>
+<a href="https://www.sapiensinteticos.com/"><img src="assets/banner.png" alt="Sint.fyi: open models for Krea 2, MiniMax H3, Z-Image Turbo, MOSS Image, FLUX.3 Klein and MiniMax Music 3 by Sapiens Sintéticos" width="100%"></a>
 
 # Sint.fyi models
 
-Open models for Krea 2, MiniMax H3, Z-Image Turbo, MOSS Image and FLUX.3 Klein. Each one does one job, and every sample on its page carries the prompt that made it: paste it, then change the subject.
+Open models for Krea 2, MiniMax H3, Z-Image Turbo, MOSS Image, FLUX.3 Klein and MiniMax Music 3. Each one does one job, and every sample on its page carries the prompt that made it: paste it, then change the subject.
 
 The files live on Hugging Face, Civitai and ModelScope. This repo is the map, and [`models.json`](models.json) is the same map for agents and scripts.
 
@@ -213,6 +213,21 @@ fashion magazine covers with real text, on MOSS Image<br>
 <sub>Trigger <code>VOGNE</code> · Runs on MOSS Image</sub><br>
 <sub><a href="https://civitai.com/models/3058883">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/VOGNE-Magazine-Covers-MOSS-LoRA">Hugging Face</a></sub>
 </td>
+</tr>
+</table>
+
+## Music
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://huggingface.co/Sapiensinteticos/Sint-Cabaret-Music-3-LoRA"><img src="previews/Sint-Cabaret-Music-3-LoRA.webp" width="400" alt="Sint Cabaret: satirical cabaret songs in any language, on MiniMax Music 3"></a><br>
+<b><a href="https://huggingface.co/Sapiensinteticos/Sint-Cabaret-Music-3-LoRA">Sint Cabaret</a></b><br>
+satirical cabaret songs in any language, on MiniMax Music 3<br>
+<sub>Trigger <code>sintcabaret</code> · Runs on MiniMax Music 3</sub><br>
+<sub><a href="https://civitai.com/models/3069916">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Sint-Cabaret-Music-3-LoRA">Hugging Face</a></sub>
+</td>
+<td width="50%"></td>
 </tr>
 </table>
 

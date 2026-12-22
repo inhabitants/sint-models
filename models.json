@@ -1458,6 +1458,54 @@
           "prompt": "VOGNE, a fashion magazine cover. A hat shop where dozens of hats fly through the air like a flock of birds around an old milliner who is calmly sewing. Ink line illustration with watercolour wash on off-white paper. Cover lines: MILLINERY / Migrates in spring; THE FLOCK / Felt, mostly; HEADLINES / Literally. Date MAR 2030. Bottom line SEED 7373."
         }
       ]
+    },
+    {
+      "name": "Sint Cabaret",
+      "title": "Sint Cabaret · Satirical Cabaret Songs in Any Language, MiniMax Music 3 LoRA",
+      "section": "Music",
+      "section_pt": "Música",
+      "summary": "satirical cabaret songs in any language, on MiniMax Music 3",
+      "summary_pt": "canção satírica de cabaré em qualquer língua, no MiniMax Music 3",
+      "kind": "lora",
+      "triggers": [
+        "sintcabaret"
+      ],
+      "runs_on": [
+        "MiniMax Music 3"
+      ],
+      "files": [
+        {
+          "file": "sint-cabaret-music-3_v1-minimax-music-3.safetensors",
+          "runs_on": "MiniMax Music 3",
+          "version": "v1 · MiniMax Music 3",
+          "mb": 253,
+          "sha256": "d64f9d06fa6bf61c3924e4dd46d206eca63879a63ea54ed8f61b2ad5e0667aba"
+        }
+      ],
+      "links": {
+        "huggingface": "https://huggingface.co/Sapiensinteticos/Sint-Cabaret-Music-3-LoRA",
+        "civitai": "https://civitai.com/models/3069916",
+        "modelscope": null
+      },
+      "license": "https://huggingface.co/Sapiensinteticos/Sint-Cabaret-Music-3-LoRA/blob/main/LICENSE.md",
+      "preview": "previews/Sint-Cabaret-Music-3-LoRA.webp",
+      "media": [
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Sint-Cabaret-Music-3-LoRA/resolve/main/media/01.mp4",
+          "kind": "video",
+          "prompt": "sintcabaret song. Sung in English; female lead vocal, coy and conspiratorial, belting the chorus. Around 138 bpm in E minor, 3/4 time. The lyrics are a satirical take on accepting terms and conditions without reading them."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Sint-Cabaret-Music-3-LoRA/resolve/main/media/02.mp4",
+          "kind": "video",
+          "prompt": "sintcabaret song. Sung in French; female lead vocal, wry and breathless, belted on the hook. Around 140 bpm in F minor, 3/4 time. The lyrics are a satirical take on resetting a forgotten password."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Sint-Cabaret-Music-3-LoRA/resolve/main/media/03.mp4",
+          "kind": "video",
+          "prompt": "sintcabaret song. Sung in English; male lead vocal, crisp comic diction with sung-spoken patter. Around 150 bpm in C minor, 4/4 time. The lyrics are a satirical take on paying a subscription for everything."
+        }
+      ]
     }
   ]
 }
