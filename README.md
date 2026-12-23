@@ -6,6 +6,31 @@ Open models for Krea 2, MiniMax H3, Z-Image Turbo, MOSS Image, FLUX.3 Klein and 
 
 The files live on Hugging Face, Civitai and ModelScope. This repo is the map, and [`models.json`](models.json) is the same map for agents and scripts.
 
+## Get one
+
+```bash
+git clone https://github.com/inhabitants/sint-models && cd sint-models
+python get.py                                             # the list
+python get.py big-cities --base krea --comfy ~/ComfyUI    # into the right folder, checksum verified
+python get.py big-cities --prompts                        # the prompts behind the samples
+```
+
+Python 3.8 or newer, nothing to install. LoRAs, the checkpoint and the workflows each go where ComfyUI looks for them.
+
+Or paste this to your agent:
+
+> Use github.com/inhabitants/sint-models to put Big Cities in my ComfyUI.
+
+## What is here
+
+- [Game assets](#game-assets): `sint-pixel` `sint-isometric` `sint-albedo` `sint-poses`
+- [Places](#places): `big-cities`
+- [Video on MiniMax H3](#video-on-minimax-h3): `smart-glasses-pov` `friends-pov` `inbt` `sint-turntable` `batkin` `opsint`
+- [Illustration and painting](#illustration-and-painting): `ad-infinitum` `golden-age-fairy-tale` `tinta-bestiary` `ad-infinitum-press` `stormkeep` `black-peacock` `ever-after-inc` `garden-bestiary`
+- [Edit one image](#edit-one-image): `sint-angle`
+- [Photo and film](#photo-and-film): `biofoto` `vogne`
+- [Music](#music): `sint-cabaret` `sint-cabaret-workflow`
+
 ## Game assets
 
 <table>
@@ -239,7 +264,7 @@ a theme in, a song out<br>
 
 ## Run them
 
-- **ComfyUI:** each model page says where the file goes, with steps and strength.
+- **ComfyUI:** `get.py` puts the file in place; each model page has the steps and the strength.
 - **Prompts:** every sample on Hugging Face and Civitai keeps the prompt and seed that made it.
 - **New models** open one at a time on Hugging Face, then land here.
 
@@ -251,7 +276,7 @@ a theme in, a song out<br>
 
 ## License
 
-Each model ships under the license linked on its own page, plus its base model's license. This catalog (README, `models.json` and previews) is [CC BY 4.0](LICENSE.md). Every preview is AI-generated.
+Each model ships under the license linked on its own page, plus its base model's license. This catalog (README, `models.json` and previews) is [CC BY 4.0](LICENSE.md), and `get.py` is MIT. Every preview is AI-generated.
 
 Published as is, with no support promised.
 

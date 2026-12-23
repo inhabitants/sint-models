@@ -539,7 +539,7 @@
       "section_pt": "Vídeo no MiniMax H3",
       "summary": "a 360° turntable from one image (workflow)",
       "summary_pt": "giro de 360° a partir de uma imagem só (workflow)",
-      "kind": "lora",
+      "kind": "workflow",
       "triggers": [],
       "runs_on": [
         "MiniMax H3"
@@ -959,7 +959,7 @@
       "section_pt": "Ilustração e pintura",
       "summary": "the vintage ad page merged into MOSS Image, no LoRA to load (checkpoint)",
       "summary_pt": "a página de anúncio antigo fundida no MOSS Image, sem LoRA pra carregar (checkpoint)",
-      "kind": "lora",
+      "kind": "checkpoint",
       "triggers": [],
       "runs_on": [
         "MOSS Image"
@@ -1514,7 +1514,7 @@
       "section_pt": "Música",
       "summary": "a theme in, a song out",
       "summary_pt": "entra um tema, sai uma canção",
-      "kind": "lora",
+      "kind": "workflow",
       "triggers": [],
       "runs_on": [
         "MiniMax Music 3"
