@@ -204,7 +204,7 @@ move the camera in one image, on FLUX.3 Klein<br>
 <b><a href="https://huggingface.co/Sapiensinteticos/Krea-2-Biofoto-LoRA">Krea 2 Biofoto</a></b><br>
 field photography of wildlife that never existed<br>
 <sub>Trigger <code>biofotosint</code> · Runs on Krea 2</sub><br>
-<sub><a href="https://civitai.com/models/3052652">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Krea-2-Biofoto-LoRA">Hugging Face</a></sub>
+<sub><a href="https://civitai.com/models/3052652">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Krea-2-Biofoto-LoRA">Hugging Face</a> · <a href="https://www.modelscope.ai/models/borderless/Krea-2-Biofoto-LoRA">ModelScope</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://huggingface.co/Sapiensinteticos/VOGNE-Magazine-Covers-MOSS-LoRA"><img src="previews/VOGNE-Magazine-Covers-MOSS-LoRA.webp" width="400" alt="VOGNE: fashion magazine covers with real text, on MOSS Image"></a><br>
@@ -227,7 +227,13 @@ satirical cabaret songs in any language, on MiniMax Music 3<br>
 <sub>Trigger <code>sintcabaret</code> · Runs on MiniMax Music 3</sub><br>
 <sub><a href="https://civitai.com/models/3069916">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Sint-Cabaret-Music-3-LoRA">Hugging Face</a></sub>
 </td>
-<td width="50%"></td>
+<td width="50%" valign="top">
+<a href="https://huggingface.co/Sapiensinteticos/Sint-Cabaret-Music-3-Workflow"><img src="previews/Sint-Cabaret-Music-3-Workflow.webp" width="400" alt="Sint Cabaret workflow: a theme in, a song out"></a><br>
+<b><a href="https://huggingface.co/Sapiensinteticos/Sint-Cabaret-Music-3-Workflow">Sint Cabaret workflow</a></b><br>
+a theme in, a song out<br>
+<sub>Runs on MiniMax Music 3</sub><br>
+<sub><a href="https://civitai.com/models/3070032">Civitai</a> · <a href="https://huggingface.co/Sapiensinteticos/Sint-Cabaret-Music-3-Workflow">Hugging Face</a></sub>
+</td>
 </tr>
 </table>
 

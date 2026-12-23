@@ -1359,7 +1359,7 @@
       "links": {
         "huggingface": "https://huggingface.co/Sapiensinteticos/Krea-2-Biofoto-LoRA",
         "civitai": "https://civitai.com/models/3052652",
-        "modelscope": null
+        "modelscope": "https://www.modelscope.ai/models/borderless/Krea-2-Biofoto-LoRA"
       },
       "license": "https://huggingface.co/Sapiensinteticos/Krea-2-Biofoto-LoRA/blob/main/LICENSE.md",
       "preview": "previews/Krea-2-Biofoto-LoRA.webp",
@@ -1504,6 +1504,52 @@
           "url": "https://huggingface.co/Sapiensinteticos/Sint-Cabaret-Music-3-LoRA/resolve/main/media/03.mp4",
           "kind": "video",
           "prompt": "sintcabaret song. Sung in English; male lead vocal, crisp comic diction with sung-spoken patter. Around 150 bpm in C minor, 4/4 time. The lyrics are a satirical take on paying a subscription for everything."
+        }
+      ]
+    },
+    {
+      "name": "Sint Cabaret workflow",
+      "title": "Sint Cabaret · Theme In, Song Out (MiniMax Music 3 workflow)",
+      "section": "Music",
+      "section_pt": "Música",
+      "summary": "a theme in, a song out",
+      "summary_pt": "entra um tema, sai uma canção",
+      "kind": "lora",
+      "triggers": [],
+      "runs_on": [
+        "MiniMax Music 3"
+      ],
+      "files": [
+        {
+          "file": "sint-cabaret-music-3_v1-0.zip",
+          "runs_on": "MiniMax Music 3",
+          "version": "v1.0",
+          "mb": 0,
+          "sha256": "72e9efbeaf05d7798b50124161c68af3f80d306af580037f50010d75d108e8c1"
+        }
+      ],
+      "links": {
+        "huggingface": "https://huggingface.co/Sapiensinteticos/Sint-Cabaret-Music-3-Workflow",
+        "civitai": "https://civitai.com/models/3070032",
+        "modelscope": null
+      },
+      "license": "https://huggingface.co/Sapiensinteticos/Sint-Cabaret-Music-3-Workflow/blob/main/LICENSE.md",
+      "preview": "previews/Sint-Cabaret-Music-3-Workflow.webp",
+      "media": [
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Sint-Cabaret-Music-3-Workflow/resolve/main/media/01.mp4",
+          "kind": "video",
+          "prompt": "sintcabaret song. Sung in English; male lead vocal, weary and wry, spoken-sung verses and a shouted chorus. Around 132 bpm in A minor, 4/4 time. The lyrics are a satirical take on my smart watch keeps telling me to breathe."
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Sint-Cabaret-Music-3-Workflow/resolve/main/media/02.jpeg",
+          "kind": "image",
+          "prompt": "Sint Cabaret · Theme In, Song Out (MiniMax Music 3 workflow)"
+        },
+        {
+          "url": "https://huggingface.co/Sapiensinteticos/Sint-Cabaret-Music-3-Workflow/resolve/main/media/03.mp4",
+          "kind": "video",
+          "prompt": "sintcabaret song. Sung in French; female lead vocal, wry and breathless, belted on the hook. Around 140 bpm in F minor, 3/4 time. The lyrics are a satirical take on resetting a forgotten password."
         }
       ]
     }
